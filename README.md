@@ -1,8 +1,8 @@
 # 2027 人力资源实习岗位清单（每日更新）
 
-最近 30 天企业官网新发布的人力资源方向的实习岗位，共 171 个，每天自动更新。
+最近 30 天企业官网新发布的人力资源方向的实习岗位，共 162 个，每天自动更新。
 
-最近更新：2026-12-19（北京时间）
+最近更新：2026-12-20（北京时间）
 
 > 一份简历批量投递这些岗位：[锦鲤求职 AI 自动网申](https://jinliqiuzhi.com/auto-apply.html?utm_source=github&utm_medium=readme_cta&utm_campaign=2027_hr_internship)，AI 帮你在企业官网填表，登录、验证码和最终提交由你本人确认。
 
@@ -50,15 +50,15 @@
 
 ## 目录
 
-- [招聘](#招聘)（71）
-- [人力资源专员/助理](#人力资源专员助理)（66）
+- [招聘](#招聘)（69）
+- [人力资源专员/助理](#人力资源专员助理)（62）
 - [培训](#培训)（10）
 - [HRBP](#hrbp)（6）
 - [企业文化](#企业文化)（4）
 - [组织发展](#组织发展)（3）
-- [员工关系](#员工关系)（3）
+- [员工关系](#员工关系)（2）
 - [薪酬绩效](#薪酬绩效)（2）
-- [其他](#其他)（6）
+- [其他](#其他)（4）
 
 ## 招聘
 
@@ -133,15 +133,12 @@
 | 元气森林 | 国际化HRBP实习生（可转正） | 北京 | 2026-11-24 | — | [投递](https://jinliqiuzhi.com/jobs/1169223.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hr_internship&utm_content=%E6%8B%9B%E8%81%98) |
 | 小米 | 人力资源实习生-国际招聘-2027届 | 北京 | 2026-11-24 | — | [投递](https://jinliqiuzhi.com/jobs/1185689.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hr_internship&utm_content=%E6%8B%9B%E8%81%98) |
 | 快手 | 招聘实习生-【电商HR】 | 北京 | 2026-11-23 | — | [投递](https://jinliqiuzhi.com/jobs/1163621.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hr_internship&utm_content=%E6%8B%9B%E8%81%98) |
-| 吉姆西半导体科技 | 人事实习生（27届、28届） | 无锡 | 2026-11-20 | — | [投递](https://jinliqiuzhi.com/jobs/1158888.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hr_internship&utm_content=%E6%8B%9B%E8%81%98) |
-| 小红书 | 招聘实习生-产品方向 | 上海、北京 | 2026-11-20 | — | [投递](https://jinliqiuzhi.com/jobs/1159276.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hr_internship&utm_content=%E6%8B%9B%E8%81%98) |
 
 ## 人力资源专员/助理
 
 | 公司 | 岗位 | 城市 | 发布日 | 截止 | 投递 |
 |---|---|---|---|---|---|
 | 五矿创新投资 | 人力资源实习生（可能具备留用资格） | 北京 | 2026-12-18 | — | [投递](https://jinliqiuzhi.com/jobs/1216260.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hr_internship&utm_content=%E4%BA%BA%E5%8A%9B%E8%B5%84%E6%BA%90%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86) |
-| 中国原子能科学研究院 | 人力资源实习岗(J31745) | 北京 | 2026-12-18 | — | [投递](https://jinliqiuzhi.com/jobs/1215942.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hr_internship&utm_content=%E4%BA%BA%E5%8A%9B%E8%B5%84%E6%BA%90%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86) |
 | Bulgari Hotel Shanghai | Human Resources Intern 人力资源部实习生 | 上海 | 2026-12-18 | — | [投递](https://jinliqiuzhi.com/jobs/1215894.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hr_internship&utm_content=%E4%BA%BA%E5%8A%9B%E8%B5%84%E6%BA%90%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86) |
 | 软通动力 | 【27届】人事专员 | 北京 | 2026-12-18 | — | [投递](https://jinliqiuzhi.com/jobs/1216290.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hr_internship&utm_content=%E4%BA%BA%E5%8A%9B%E8%B5%84%E6%BA%90%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86) |
 | Roche | P&C BP Intern( HR Intern) | 上海 | 2026-12-18 | — | [投递](https://jinliqiuzhi.com/jobs/1215954.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hr_internship&utm_content=%E4%BA%BA%E5%8A%9B%E8%B5%84%E6%BA%90%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86) |
@@ -203,9 +200,6 @@
 | 华大基因 | 人力实习生（BGI-Nutri）(J29006) | 深圳 | 2026-11-23 | — | [投递](https://jinliqiuzhi.com/jobs/1165818.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hr_internship&utm_content=%E4%BA%BA%E5%8A%9B%E8%B5%84%E6%BA%90%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86) |
 | 复星财富 | HR实习生（AI方向） | 深圳 | 2026-11-23 | — | [投递](https://jinliqiuzhi.com/jobs/1166115.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hr_internship&utm_content=%E4%BA%BA%E5%8A%9B%E8%B5%84%E6%BA%90%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86) |
 | 复星财富 | HR实习生（AI方向） | 深圳 | 2026-11-23 | — | [投递](https://jinliqiuzhi.com/jobs/1166066.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hr_internship&utm_content=%E4%BA%BA%E5%8A%9B%E8%B5%84%E6%BA%90%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86) |
-| 51Talk | SSC实习生 | 北京 | 2026-11-21 | — | [投递](https://jinliqiuzhi.com/jobs/1161662.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hr_internship&utm_content=%E4%BA%BA%E5%8A%9B%E8%B5%84%E6%BA%90%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86) |
-| 兴业银行 | 人力资源部人力资源岗 | 上海 | 2026-11-20 | — | [投递](https://jinliqiuzhi.com/jobs/1159251.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hr_internship&utm_content=%E4%BA%BA%E5%8A%9B%E8%B5%84%E6%BA%90%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86) |
-| 民生人寿保险 | 人力资源管理类实习生 | 上海 | 2026-11-20 | — | [投递](https://jinliqiuzhi.com/jobs/1158820.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hr_internship&utm_content=%E4%BA%BA%E5%8A%9B%E8%B5%84%E6%BA%90%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86) |
 
 ## 培训
 
@@ -256,7 +250,6 @@
 |---|---|---|---|---|---|
 | TCL | SSC人事实习生 | 中山 | 2026-12-15 | — | [投递](https://jinliqiuzhi.com/jobs/1208577.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hr_internship&utm_content=%E5%91%98%E5%B7%A5%E5%85%B3%E7%B3%BB) |
 | 北芯生命 | 人力资源实习生-员工关系 | 深圳 | 2026-11-27 | — | [投递](https://jinliqiuzhi.com/jobs/1176226.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hr_internship&utm_content=%E5%91%98%E5%B7%A5%E5%85%B3%E7%B3%BB) |
-| 泰康 | 员工关系实习生(J70454) | 宁波 | 2026-11-20 | — | [投递](https://jinliqiuzhi.com/jobs/1161067.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hr_internship&utm_content=%E5%91%98%E5%B7%A5%E5%85%B3%E7%B3%BB) |
 
 ## 薪酬绩效
 
@@ -273,8 +266,6 @@
 | 博世 | 人事数字化实习生 | 长沙 | 2026-12-10 | — | [投递](https://jinliqiuzhi.com/jobs/1203103.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hr_internship&utm_content=other) |
 | 北京上为咨询 | 人才测评实习生自招 | 北京 | 2026-11-30 | — | [投递](https://jinliqiuzhi.com/jobs/1180144.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hr_internship&utm_content=other) |
 | 睿创微纳 | HR实习生 | 苏州 | 2026-11-28 | — | [投递](https://jinliqiuzhi.com/jobs/1179769.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hr_internship&utm_content=other) |
-| 阳光保险集团 | 人事行政部.实习生岗(J22543) | — | 2026-11-21 | — | [投递](https://jinliqiuzhi.com/jobs/1161356.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hr_internship&utm_content=other) |
-| 阳光保险 | 人事行政部.实习生岗(J22543) | — | 2026-11-21 | — | [投递](https://jinliqiuzhi.com/jobs/1159371.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hr_internship&utm_content=other) |
 
 ## 说明
 
