@@ -1,13 +1,635 @@
 {
-  "updated": "2026-12-22",
-  "from": "2026-11-23",
+  "updated": "2026-12-23",
+  "from": "2026-11-24",
   "jobs": [
+    {
+      "id": 1220778,
+      "title": "人力资源实习生（招聘方向）",
+      "company": "携程",
+      "brand": "携程",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/8CHl3z9hg44DhmfA1XuQPZ.png",
+      "company_tags": [
+        "internet",
+        "listed"
+      ],
+      "url": "https://app.mokahr.com/social-recruitment/trip/70415#/job/3a98f983-cb43-40f0-9da8-34ca2a1b9ace",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "人力/财务/行政",
+      "subcategory": "人力资源",
+      "category_l3": "招聘",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [],
+      "graduation_requirement": null,
+      "major_requirement": "专业不限",
+      "major_status": "unrestricted",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "逻辑分析能力",
+        "沟通能力",
+        "学习能力",
+        "AI应用的典型落地场景"
+      ],
+      "posted_at": "2026-12-22T09:42:24",
+      "first_seen_at": "2026-12-22T20:28:38.861506",
+      "last_seen_at": "2026-12-22T20:30:48.315692"
+    },
+    {
+      "id": 1219781,
+      "title": "HRBP实习生",
+      "company": "深圳麦格米特电气股份有限公司",
+      "brand": "深圳麦格米特电气",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3Jy2ch22Ikky3WDvUZ1sIgYF.png",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://megmeet.hotjob.cn/wt/Megmeet/web/index?brandCode=1&recruitType=2#postId=445101",
+      "status": "open",
+      "cities": [
+        "深圳"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "深圳"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "人力/财务/行政",
+      "subcategory": "人力资源",
+      "category_l3": "HRBP",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "机械/制造"
+      ],
+      "majors": [
+        "英语",
+        "心理学",
+        "工商管理",
+        "人力资源管理"
+      ],
+      "graduation_requirement": "本科及以上学历在读，人力资源管理、心理学、工商管理、英语等相关专业优先；",
+      "major_requirement": "本科及以上学历在读，人力资源管理、心理学、工商管理、英语等相关专业优先；",
+      "major_status": "unknown",
+      "overseas_students": true,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "英语听说读写能力",
+        "英语作为工作语言",
+        "Word、Excel、PowerPoint等办公软件",
+        "基础的数据整理能力",
+        "沟通协调能力"
+      ],
+      "posted_at": "2026-12-22T09:08:42",
+      "first_seen_at": "2026-12-22T19:13:58.432994",
+      "last_seen_at": "2026-12-22T19:15:29.536099"
+    },
+    {
+      "id": 1220971,
+      "title": "人力实习生",
+      "company": "吉利科技集团",
+      "brand": "吉利科技集团",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1ujriL1zTsnw22AOGF1AKfIt.png",
+      "company_tags": [],
+      "url": "https://app.mokahr.com/campus-recruitment/geely/78436#/job/4b32c938-2a8d-49e6-9de6-1a7a1352611f",
+      "status": "open",
+      "cities": [
+        "台州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "浙江",
+          "city": "台州"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "人力/财务/行政",
+      "subcategory": "人力资源",
+      "category_l3": "人力资源专员/助理",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "汽车"
+      ],
+      "majors": [
+        "心理学",
+        "统计学",
+        "工商管理",
+        "人力资源管理"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "本科及以上学历，人力资源、心理学、工商管理、统计学等相关专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "Office"
+      ],
+      "posted_at": "2026-12-22T09:00:32",
+      "first_seen_at": "2026-12-22T20:48:45.613172",
+      "last_seen_at": "2026-12-22T20:50:14.983676"
+    },
+    {
+      "id": 1219901,
+      "title": "人力实习生",
+      "company": "吉利汽车",
+      "brand": "吉利汽车",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1HHRMK2ty3ZOl2ZV4wdpNk.ico",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://app.mokahr.com/campus-recruitment/geely/78436#/job/4b32c938-2a8d-49e6-9de6-1a7a1352611f",
+      "status": "open",
+      "cities": [
+        "台州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "浙江",
+          "city": "台州"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "人力/财务/行政",
+      "subcategory": "人力资源",
+      "category_l3": "人力资源专员/助理",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "汽车"
+      ],
+      "majors": [
+        "心理学",
+        "统计学",
+        "工商管理",
+        "人力资源管理"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "人力资源、心理学、工商管理、统计学等相关专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "Office"
+      ],
+      "posted_at": "2026-12-22T09:00:32",
+      "first_seen_at": "2026-12-22T19:17:29.464226",
+      "last_seen_at": "2026-12-22T19:19:19.580508"
+    },
+    {
+      "id": 1220884,
+      "title": "人力资源实习生-北京",
+      "company": "特斯拉",
+      "brand": "特斯拉",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4E1tmE19H3TL1MZOV5dW9Qj.png",
+      "company_tags": [
+        "foreign"
+      ],
+      "url": "https://app.mokahr.com/campus-recruitment/tesla/41460#/job/4fe24ce1-ce20-4075-a6fa-de3d7e486898",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "人力/财务/行政",
+      "subcategory": "人力资源",
+      "category_l3": "人力资源专员/助理",
+      "education_min": null,
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "汽车"
+      ],
+      "majors": [],
+      "graduation_requirement": null,
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "沟通能力",
+        "信息整理与逻辑分析能力",
+        "Excel",
+        "PPT",
+        "办公软件",
+        "数据处理能力"
+      ],
+      "posted_at": "2026-12-22T06:13:24",
+      "first_seen_at": "2026-12-22T20:39:38.772178",
+      "last_seen_at": "2026-12-22T20:43:10.098885"
+    },
+    {
+      "id": 1220256,
+      "title": "HRBP/人力资源实习生（招聘支持方向）",
+      "company": "恒瑞医药",
+      "brand": "恒瑞医药",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3aFZyj3wuHLD2Iz7el16BuVp.png",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://app.mokahr.com/campus-recruitment/hengrui/148744#/job/b3c59e1f-9345-4fc1-ad71-6159b3336cba",
+      "status": "open",
+      "cities": [
+        "南京",
+        "连云港"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "江苏",
+          "city": "南京"
+        },
+        {
+          "country": "CN",
+          "province": "江苏",
+          "city": "连云港"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "人力/财务/行政",
+      "subcategory": "人力资源",
+      "category_l3": "招聘",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "医药/医疗"
+      ],
+      "majors": [
+        "心理学",
+        "管理科学与工程类",
+        "工商管理",
+        "人力资源管理",
+        "行政管理"
+      ],
+      "graduation_requirement": "本科及以上学历在读",
+      "major_requirement": "本科及以上学历在读，人力资源管理、工商管理、行政管理、心理学等管理类相关专业优先；",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [],
+      "posted_at": "2026-12-22T04:52:43",
+      "first_seen_at": "2026-12-22T19:42:23.051769",
+      "last_seen_at": "2026-12-22T19:43:20.231819"
+    },
+    {
+      "id": 1220225,
+      "title": "HRBP/人力资源实习生（招聘支持方向）",
+      "company": "恒瑞医药",
+      "brand": "恒瑞医药",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3aFZyj3wuHLD2Iz7el16BuVp.png",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://app.mokahr.com/campus-recruitment/hengrui/145997#/job/b3c59e1f-9345-4fc1-ad71-6159b3336cba",
+      "status": "open",
+      "cities": [
+        "南京",
+        "连云港"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "江苏",
+          "city": "南京"
+        },
+        {
+          "country": "CN",
+          "province": "江苏",
+          "city": "连云港"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "人力/财务/行政",
+      "subcategory": "人力资源",
+      "category_l3": "招聘",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "医药/医疗"
+      ],
+      "majors": [
+        "心理学",
+        "管理科学与工程类",
+        "工商管理",
+        "人力资源管理",
+        "行政管理"
+      ],
+      "graduation_requirement": "本科及以上学历在读",
+      "major_requirement": "本科及以上学历在读，人力资源管理、工商管理、行政管理、心理学等管理类相关专业优先",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [],
+      "posted_at": "2026-12-22T04:52:43",
+      "first_seen_at": "2026-12-22T19:36:51.388269",
+      "last_seen_at": "2026-12-22T19:38:27.482235"
+    },
+    {
+      "id": 1220885,
+      "title": "2027届/2028届-研发招聘实习生，车辆软件",
+      "company": "特斯拉",
+      "brand": "特斯拉",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4E1tmE19H3TL1MZOV5dW9Qj.png",
+      "company_tags": [
+        "foreign"
+      ],
+      "url": "https://app.mokahr.com/campus-recruitment/tesla/41460#/job/2699f7be-1915-4204-8cc3-65c1432f09df",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "人力/财务/行政",
+      "subcategory": "人力资源",
+      "category_l3": "招聘",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "汽车"
+      ],
+      "majors": [],
+      "graduation_requirement": "2027届/2028届-研发招聘实习生，车辆软件\n本科或硕士在读，可尽快到岗，实习期至少4个月，每周出勤5天。",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [
+        2027,
+        2028
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "沟通能力",
+        "多任务处理能力",
+        "英语听说读写能力"
+      ],
+      "posted_at": "2026-12-22T03:48:22",
+      "first_seen_at": "2026-12-22T20:39:38.772178",
+      "last_seen_at": "2026-12-22T20:43:47.648560"
+    },
+    {
+      "id": 1219638,
+      "title": "实习生（人力资源）",
+      "company": "卡奥斯",
+      "brand": "卡奥斯",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1EAdxQ2GasX9NZJCm1dGc0G.png",
+      "company_tags": [
+        "unicorn"
+      ],
+      "url": "https://maker.haier.net/client/practice/jobdetail/id/10001864",
+      "status": "open",
+      "cities": [
+        "青岛"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "山东",
+          "city": "青岛"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "人力/财务/行政",
+      "subcategory": "人力资源",
+      "category_l3": "招聘",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "工商管理",
+        "人力资源管理"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "本科及以上学历，人力资源管理、工商管理、理工类等相关专业优先；",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "Office办公软件",
+        "基础的数据分析能力"
+      ],
+      "posted_at": "2026-12-22T02:45:06",
+      "first_seen_at": "2026-12-22T19:05:14.001380",
+      "last_seen_at": "2026-12-22T20:06:12.028779"
+    },
+    {
+      "id": 1219961,
+      "title": "HR实习生",
+      "company": "沐瞳科技",
+      "brand": "沐瞳科技",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1UegPk30bUTW2Ch7pr24GYj8.png",
+      "company_tags": [],
+      "url": "https://moonton.jobs.feishu.cn/campus/position/7722007499260643620/detail",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "人力/财务/行政",
+      "subcategory": "人力资源",
+      "category_l3": "人力资源专员/助理",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "人力资源管理"
+      ],
+      "graduation_requirement": "本科或硕士在读，人力资源相关专业优先考虑；",
+      "major_requirement": "本科或硕士在读，人力资源相关专业优先考虑；",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "Office（excel,ppt等）等常用办公软件",
+        "数据处理能力",
+        "数据统计经验",
+        "AI"
+      ],
+      "posted_at": "2026-12-21T22:19:42.289000",
+      "first_seen_at": "2026-12-22T19:19:37.136625",
+      "last_seen_at": "2026-12-22T19:20:17.048409"
+    },
+    {
+      "id": 1220081,
+      "title": "人力资源实习生（招聘方向）(MJ038261)",
+      "company": "携程集团",
+      "brand": "携程集团",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/8CHl3z9hg44DhmfA1XuQPZ.png",
+      "company_tags": [
+        "internet",
+        "listed"
+      ],
+      "url": "https://careers.ctrip.com#/experienced/job-detail/MJ038261",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "人力/财务/行政",
+      "subcategory": "人力资源",
+      "category_l3": "招聘",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [],
+      "graduation_requirement": null,
+      "major_requirement": "专业不限",
+      "major_status": "unrestricted",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "逻辑分析能力",
+        "沟通能力",
+        "AI应用的典型落地场景"
+      ],
+      "posted_at": "2026-12-21T16:00:00",
+      "first_seen_at": "2026-12-22T19:25:04.572377",
+      "last_seen_at": "2026-12-22T19:26:15.758452"
+    },
     {
       "id": 1219424,
       "title": "实习生",
       "company": "纵腾",
       "brand": "纵腾",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/xJUQd4uelIN4nFYnV2t2r09.png",
       "company_tags": [
         "unicorn",
         "foreign"
@@ -60,7 +682,7 @@
       ],
       "posted_at": "2026-12-21T07:44:27",
       "first_seen_at": "2026-12-21T22:28:24.836979",
-      "last_seen_at": "2026-12-21T22:29:41.562875"
+      "last_seen_at": "2026-12-22T22:26:24.318684"
     },
     {
       "id": 1218958,
@@ -110,7 +732,7 @@
       ],
       "posted_at": "2026-12-20T16:00:00",
       "first_seen_at": "2026-12-21T20:56:22.838487",
-      "last_seen_at": "2026-12-21T21:15:13.326557"
+      "last_seen_at": "2026-12-22T20:19:18.657750"
     },
     {
       "id": 1217721,
@@ -167,14 +789,14 @@
       ],
       "posted_at": "2026-12-20T16:00:00",
       "first_seen_at": "2026-12-21T19:22:42.887766",
-      "last_seen_at": "2026-12-21T19:23:20.518580"
+      "last_seen_at": "2026-12-22T19:22:44.625343"
     },
     {
       "id": 1217132,
       "title": "人力资源部实习生(J17774)",
       "company": "成都东安湖馨乐庭公寓酒店",
       "brand": "成都东安湖馨乐庭公寓酒店",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2u7NwL3NrMRZ3yxQJ61NRrKN.png",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3synES3tO5Fg27qJEs1U9Gpy.png",
       "company_tags": [
         "foreign"
       ],
@@ -225,7 +847,7 @@
       ],
       "posted_at": "2026-12-20T10:42:39",
       "first_seen_at": "2026-12-20T19:20:40.324209",
-      "last_seen_at": "2026-12-21T19:21:23.542316"
+      "last_seen_at": "2026-12-22T19:49:20.336534"
     },
     {
       "id": 1216260,
@@ -281,7 +903,7 @@
       ],
       "posted_at": "2026-12-18T07:45:44",
       "first_seen_at": "2026-12-18T20:56:22.557193",
-      "last_seen_at": "2026-12-21T20:56:22.838487"
+      "last_seen_at": "2026-12-22T20:19:18.657750"
     },
     {
       "id": 1216046,
@@ -334,7 +956,7 @@
       ],
       "posted_at": "2026-12-18T07:28:38",
       "first_seen_at": "2026-12-18T20:32:25.139207",
-      "last_seen_at": "2026-12-21T20:34:25.659849"
+      "last_seen_at": "2026-12-22T20:28:38.861506"
     },
     {
       "id": 1215894,
@@ -383,7 +1005,7 @@
       "skills": [],
       "posted_at": "2026-12-18T03:27:04",
       "first_seen_at": "2026-12-18T20:05:03.440288",
-      "last_seen_at": "2026-12-21T20:09:55.502667"
+      "last_seen_at": "2026-12-22T20:05:42.523831"
     },
     {
       "id": 1216290,
@@ -445,14 +1067,14 @@
       ],
       "posted_at": "2026-12-18T03:26:10",
       "first_seen_at": "2026-12-18T20:56:22.032278",
-      "last_seen_at": "2026-12-21T20:50:43.643004"
+      "last_seen_at": "2026-12-22T20:58:23.501003"
     },
     {
       "id": 1215912,
       "title": "招聘实习生",
       "company": "阶跃星辰",
       "brand": "阶跃星辰",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/479zoJ3rLfGVYjKac38nslI.png",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/vIH9J40qOzB3wcY0s2OrKEs.png",
       "company_tags": [
         "unicorn",
         "ai_startup"
@@ -497,7 +1119,7 @@
       "skills": [],
       "posted_at": "2026-12-18T02:52:58",
       "first_seen_at": "2026-12-18T20:08:56.052377",
-      "last_seen_at": "2026-12-21T20:03:02.516022"
+      "last_seen_at": "2026-12-22T20:01:03.302782"
     },
     {
       "id": 1215290,
@@ -549,7 +1171,7 @@
       ],
       "posted_at": "2026-12-17T19:45:10.160000",
       "first_seen_at": "2026-12-18T19:14:44.660808",
-      "last_seen_at": "2026-12-21T19:10:16.289244"
+      "last_seen_at": "2026-12-22T19:12:42.090862"
     },
     {
       "id": 1214831,
@@ -609,14 +1231,14 @@
       ],
       "posted_at": "2026-12-17T17:05:29.972837",
       "first_seen_at": "2026-12-17T21:16:22.335610",
-      "last_seen_at": "2026-12-21T21:36:26.320038"
+      "last_seen_at": "2026-12-22T21:30:26.853549"
     },
     {
       "id": 1216105,
       "title": "人力资源实习生（招聘方向）(MJ038227)",
       "company": "携程集团",
       "brand": "携程集团",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/IPwoj2bCWw73CUGPeJHfVf.png",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/8CHl3z9hg44DhmfA1XuQPZ.png",
       "company_tags": [
         "internet",
         "listed"
@@ -662,14 +1284,14 @@
       ],
       "posted_at": "2026-12-17T16:00:00",
       "first_seen_at": "2026-12-18T20:40:24.711620",
-      "last_seen_at": "2026-12-21T20:38:22.805490"
+      "last_seen_at": "2026-12-22T19:25:04.572377"
     },
     {
       "id": 1216094,
       "title": "人力资源规划专员",
       "company": "比亚迪",
       "brand": "比亚迪",
-      "company_logo_url": "https://apply-bucket-prod.jinliqiuzhi.com/company-logos/44fb76f04e5d124a050970e07a1fd279a9331df79f5acd9a06b2e61452ee6976.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2iz8PT1hjfpP4dosaB2XSxLX.png",
       "company_tags": [
         "listed"
       ],
@@ -717,7 +1339,7 @@
       ],
       "posted_at": "2026-12-17T16:00:00",
       "first_seen_at": "2026-12-18T20:32:22.711584",
-      "last_seen_at": "2026-12-21T20:23:12.092993"
+      "last_seen_at": "2026-12-22T20:31:18.115544"
     },
     {
       "id": 1215747,
@@ -767,14 +1389,14 @@
       "skills": [],
       "posted_at": "2026-12-17T16:00:00",
       "first_seen_at": "2026-12-18T19:25:07.615038",
-      "last_seen_at": "2026-12-21T19:19:11.586125"
+      "last_seen_at": "2026-12-22T19:29:10.391505"
     },
     {
       "id": 1214722,
       "title": "Shanghai_HR Support_43004824",
       "company": "大众酷翼（北京）科技有限公司",
       "brand": "大众酷翼科技",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1YsBA24pHfYiZKmZKXmLlV.png",
       "company_tags": [
         "foreign"
       ],
@@ -819,7 +1441,7 @@
       ],
       "posted_at": "2026-12-17T09:40:31",
       "first_seen_at": "2026-12-17T20:57:01.776147",
-      "last_seen_at": "2026-12-21T21:05:13.376455"
+      "last_seen_at": "2026-12-22T20:59:04.389007"
     },
     {
       "id": 1214085,
@@ -866,14 +1488,14 @@
       "skills": [],
       "posted_at": "2026-12-17T08:25:35",
       "first_seen_at": "2026-12-17T19:45:14.262866",
-      "last_seen_at": "2026-12-21T20:56:22.838487"
+      "last_seen_at": "2026-12-22T20:19:18.657750"
     },
     {
       "id": 1214867,
       "title": "HR-OD实习生(J19361)",
       "company": "金山云",
       "brand": "金山云",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1cRrLf3YJs0H1rkcIS1qa6r1.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3NkAgG4D8s7A1dSIDF352VHM.png",
       "company_tags": [
         "unicorn",
         "listed"
@@ -919,7 +1541,7 @@
       ],
       "posted_at": "2026-12-17T06:21:11",
       "first_seen_at": "2026-12-17T21:28:21.769144",
-      "last_seen_at": "2026-12-21T21:48:33.455764"
+      "last_seen_at": "2026-12-22T21:43:51.770107"
     },
     {
       "id": 1213513,
@@ -976,14 +1598,14 @@
       ],
       "posted_at": "2026-12-17T05:45:46",
       "first_seen_at": "2026-12-17T19:18:13.491279",
-      "last_seen_at": "2026-12-21T19:19:21.602497"
+      "last_seen_at": "2026-12-22T19:46:35.973646"
     },
     {
       "id": 1213235,
       "title": "北京国际-人力实习生(J68708)",
       "company": "新东方",
       "brand": "新东方",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/12aOXN1yoZWb4jYffz1rReDk.png",
       "company_tags": [
         "listed"
       ],
@@ -1030,14 +1652,14 @@
       ],
       "posted_at": "2026-12-17T03:35:42",
       "first_seen_at": "2026-12-17T19:07:25.966164",
-      "last_seen_at": "2026-12-21T19:07:32.339342"
+      "last_seen_at": "2026-12-22T19:33:51.354115"
     },
     {
       "id": 1214604,
       "title": "人力共享运营实习岗",
       "company": "吉利控股集团",
       "brand": "吉利控股集团",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1GIRzb16XFKeKvQs72hOXjv.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1ujriL1zTsnw22AOGF1AKfIt.png",
       "company_tags": [],
       "url": "https://app.mokahr.com/campus-recruitment/geely/78436#/job/8965688d-a5b0-4d63-959c-b0b0c8baaed8",
       "status": "open",
@@ -1084,7 +1706,7 @@
       ],
       "posted_at": "2026-12-17T01:36:53",
       "first_seen_at": "2026-12-17T20:44:14.183726",
-      "last_seen_at": "2026-12-21T20:54:57.970123"
+      "last_seen_at": "2026-12-22T20:48:45.613172"
     },
     {
       "id": 1213584,
@@ -1140,7 +1762,7 @@
       ],
       "posted_at": "2026-12-17T01:36:53",
       "first_seen_at": "2026-12-17T19:18:53.737149",
-      "last_seen_at": "2026-12-21T19:17:05.453722"
+      "last_seen_at": "2026-12-22T19:17:29.464226"
     },
     {
       "id": 1214134,
@@ -1192,7 +1814,7 @@
       ],
       "posted_at": "2026-12-16T16:00:00",
       "first_seen_at": "2026-12-17T19:45:14.262866",
-      "last_seen_at": "2026-12-21T20:56:22.838487"
+      "last_seen_at": "2026-12-22T20:19:18.657750"
     },
     {
       "id": 1213905,
@@ -1249,14 +1871,14 @@
       ],
       "posted_at": "2026-12-16T16:00:00",
       "first_seen_at": "2026-12-17T19:07:19.775072",
-      "last_seen_at": "2026-12-21T19:19:11.586125"
+      "last_seen_at": "2026-12-22T19:29:10.391505"
     },
     {
       "id": 1212386,
       "title": "招聘实习生",
       "company": "亿腾嘉和",
       "brand": "亿腾嘉和",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/74D6B3xTx1531Wo9CvzNYO.png",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2erXbm3ge6x2MOcyR4yRHRl.png",
       "company_tags": [
         "listed"
       ],
@@ -1304,7 +1926,7 @@
       ],
       "posted_at": "2026-12-16T07:36:01",
       "first_seen_at": "2026-12-16T20:45:36.177213",
-      "last_seen_at": "2026-12-21T20:51:33.198732"
+      "last_seen_at": "2026-12-22T21:05:37.389230"
     },
     {
       "id": 1212782,
@@ -1360,14 +1982,14 @@
       ],
       "posted_at": "2026-12-16T06:42:20",
       "first_seen_at": "2026-12-16T21:13:39.918303",
-      "last_seen_at": "2026-12-21T21:19:31.102492"
+      "last_seen_at": "2026-12-22T21:14:36.349885"
     },
     {
       "id": 1214926,
       "title": "招聘管理专员（华东区人资部福建HRBP课）(J36604)",
       "company": "福州统一企业有限公司",
       "brand": "福州统一企业",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3U6zGg2Hy2sY1eECazEMACG.png",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2oeFek2Ff0zJ28uS9x1mvgJm.png",
       "company_tags": [
         "listed"
       ],
@@ -1418,7 +2040,7 @@
       ],
       "posted_at": "2026-12-16T06:11:05",
       "first_seen_at": "2026-12-17T22:06:20.392203",
-      "last_seen_at": "2026-12-21T22:12:31.918789"
+      "last_seen_at": "2026-12-22T22:10:22.692237"
     },
     {
       "id": 1212446,
@@ -1476,14 +2098,14 @@
       ],
       "posted_at": "2026-12-16T04:03:17",
       "first_seen_at": "2026-12-16T20:52:20.276430",
-      "last_seen_at": "2026-12-21T21:31:07.515456"
+      "last_seen_at": "2026-12-22T20:46:20.965492"
     },
     {
       "id": 1212077,
       "title": "人事政策专员（实习）",
       "company": "平安集团",
       "brand": "中国平安",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/19eU062Lch9i4cHFoG4A0mSI.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2QE0wb3iS9dY3xwaeEN9XxT.png",
       "company_tags": [
         "listed"
       ],
@@ -1534,7 +2156,7 @@
       ],
       "posted_at": "2026-12-16T03:16:39",
       "first_seen_at": "2026-12-16T20:27:10.089005",
-      "last_seen_at": "2026-12-21T20:53:14.040452"
+      "last_seen_at": "2026-12-22T20:39:08.394436"
     },
     {
       "id": 1212036,
@@ -1589,14 +2211,14 @@
       ],
       "posted_at": "2026-12-16T00:14:58",
       "first_seen_at": "2026-12-16T20:24:04.797675",
-      "last_seen_at": "2026-12-21T20:33:14.368807"
+      "last_seen_at": "2026-12-22T20:47:10.247473"
     },
     {
       "id": 1211963,
       "title": "实习生(J34592)",
       "company": "招商局集团",
       "brand": "招商局集团",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4kAymq3PDnRp2JEBslDDGvg.png",
       "company_tags": [
         "soe"
       ],
@@ -1648,7 +2270,7 @@
       ],
       "posted_at": "2026-12-16T00:14:58",
       "first_seen_at": "2026-12-16T20:10:08.591799",
-      "last_seen_at": "2026-12-21T20:18:16.771138"
+      "last_seen_at": "2026-12-22T20:33:07.075305"
     },
     {
       "id": 1211291,
@@ -1706,7 +2328,7 @@
       ],
       "posted_at": "2026-12-15T19:01:01.795000",
       "first_seen_at": "2026-12-16T19:13:46.237439",
-      "last_seen_at": "2026-12-21T19:10:16.289244"
+      "last_seen_at": "2026-12-22T19:12:42.090862"
     },
     {
       "id": 1212794,
@@ -1757,14 +2379,14 @@
       ],
       "posted_at": "2026-12-15T16:00:00",
       "first_seen_at": "2026-12-16T21:14:20.824053",
-      "last_seen_at": "2026-12-21T21:40:22.935295"
+      "last_seen_at": "2026-12-22T21:06:25.070086"
     },
     {
       "id": 1212577,
       "title": "KJB-人力资源实习生（企业文化方向）",
       "company": "顺丰科技",
       "brand": "顺丰科技",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2sGRLy2BJ7hf1xKdLW4byA9u.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/TzfG745CcmL2zwSEZ2caJZb.png",
       "company_tags": [
         "listed"
       ],
@@ -1802,14 +2424,14 @@
       ],
       "posted_at": "2026-12-15T16:00:00",
       "first_seen_at": "2026-12-16T20:57:14.093045",
-      "last_seen_at": "2026-12-21T20:51:04.048827"
+      "last_seen_at": "2026-12-22T21:10:24.307067"
     },
     {
       "id": 1212139,
       "title": "Talent Acquisition Coordinator Intern (4-Month Internship)",
       "company": "Qualcomm China",
       "brand": "Qualcomm China",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/338inZ1Nc05n1e8mEa22FFpD.png",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3zoJOp3DQ4CQnpTkA2xAlS9.png",
       "company_tags": [
         "foreign"
       ],
@@ -1857,14 +2479,14 @@
       ],
       "posted_at": "2026-12-15T16:00:00",
       "first_seen_at": "2026-12-16T20:29:50.559283",
-      "last_seen_at": "2026-12-21T19:45:26.124910"
+      "last_seen_at": "2026-12-22T19:44:25.773902"
     },
     {
       "id": 1211825,
       "title": "HR Intern - APAC Early in Career Program Focus",
       "company": "Roche",
       "brand": "Roche",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/DLrSx2WUlCO2cx0oC3FDzey.png",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2KRIJ42tWEGy3rySrH4yFGRR.png",
       "company_tags": [
         "foreign"
       ],
@@ -1910,14 +2532,14 @@
       ],
       "posted_at": "2026-12-15T16:00:00",
       "first_seen_at": "2026-12-16T19:52:58.716317",
-      "last_seen_at": "2026-12-21T19:53:00.041103"
+      "last_seen_at": "2026-12-22T20:07:02.375905"
     },
     {
       "id": 1211823,
       "title": "Recruitment Intern",
       "company": "Roche",
       "brand": "Roche",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/DLrSx2WUlCO2cx0oC3FDzey.png",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2KRIJ42tWEGy3rySrH4yFGRR.png",
       "company_tags": [
         "foreign"
       ],
@@ -1965,14 +2587,14 @@
       ],
       "posted_at": "2026-12-15T16:00:00",
       "first_seen_at": "2026-12-16T19:52:58.716317",
-      "last_seen_at": "2026-12-21T19:53:00.041103"
+      "last_seen_at": "2026-12-22T20:07:02.375905"
     },
     {
       "id": 1210765,
       "title": "招聘实习生",
       "company": "北芯生命",
       "brand": "北芯生命",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3LGFdN2ofyaw1TX9X944jkyS.png",
       "company_tags": [
         "unicorn",
         "foreign",
@@ -2021,14 +2643,14 @@
       ],
       "posted_at": "2026-12-15T10:27:29",
       "first_seen_at": "2026-12-15T21:44:50.006316",
-      "last_seen_at": "2026-12-21T21:49:00.833361"
+      "last_seen_at": "2026-12-22T21:42:28.512726"
     },
     {
       "id": 1209532,
       "title": "日常实习-HR实习生-人力资源部【MJ021045】",
       "company": "滴滴",
       "brand": "滴滴",
-      "company_logo_url": "https://apply-bucket-prod.jinliqiuzhi.com/company-logos/c948f3e8c878fb3505d4327b1b32342641a20015e96ff70437b3921930031ad1.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4wZ2dD3xstX22vT4WA1M8bux.png",
       "company_tags": [
         "internet",
         "unicorn",
@@ -2078,7 +2700,7 @@
       ],
       "posted_at": "2026-12-15T08:39:47",
       "first_seen_at": "2026-12-15T19:41:15.703367",
-      "last_seen_at": "2026-12-21T20:40:41.637547"
+      "last_seen_at": "2026-12-22T20:44:22.476238"
     },
     {
       "id": 1208577,
@@ -2136,14 +2758,14 @@
       ],
       "posted_at": "2026-12-15T08:08:10",
       "first_seen_at": "2026-12-15T19:05:29.133490",
-      "last_seen_at": "2026-12-21T19:05:18.683591"
+      "last_seen_at": "2026-12-22T19:05:26.485304"
     },
     {
       "id": 1210801,
       "title": "ssc实习生(J19359)",
       "company": "金山云",
       "brand": "金山云",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1cRrLf3YJs0H1rkcIS1qa6r1.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3NkAgG4D8s7A1dSIDF352VHM.png",
       "company_tags": [
         "unicorn",
         "listed"
@@ -2186,7 +2808,7 @@
       "skills": [],
       "posted_at": "2026-12-15T07:11:35",
       "first_seen_at": "2026-12-15T21:46:46.099290",
-      "last_seen_at": "2026-12-21T21:48:33.455764"
+      "last_seen_at": "2026-12-22T21:43:51.770107"
     },
     {
       "id": 1210652,
@@ -2227,14 +2849,14 @@
       "skills": [],
       "posted_at": "2026-12-15T02:29:18",
       "first_seen_at": "2026-12-15T21:10:21.629753",
-      "last_seen_at": "2026-12-21T21:16:03.886606"
+      "last_seen_at": "2026-12-22T21:08:11.211199"
     },
     {
       "id": 1209959,
       "title": "招聘实习生（服体-1月）",
       "company": "美团",
       "brand": "美团",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1AB4jd21TZZA199bFrzRlf.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3cAZJK1BQ1LPpEMFi4eaXWh.png",
       "company_tags": [
         "internet",
         "unicorn",
@@ -2280,14 +2902,14 @@
       ],
       "posted_at": "2026-12-15T00:21:20",
       "first_seen_at": "2026-12-15T20:34:56.473923",
-      "last_seen_at": "2026-12-21T20:51:18.759543"
+      "last_seen_at": "2026-12-22T20:27:18.934545"
     },
     {
       "id": 1209961,
       "title": "职能招聘实习生",
       "company": "美团",
       "brand": "美团",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1AB4jd21TZZA199bFrzRlf.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3cAZJK1BQ1LPpEMFi4eaXWh.png",
       "company_tags": [
         "internet",
         "unicorn",
@@ -2336,7 +2958,7 @@
       ],
       "posted_at": "2026-12-14T22:40:23",
       "first_seen_at": "2026-12-15T20:34:56.473923",
-      "last_seen_at": "2026-12-21T20:51:18.759543"
+      "last_seen_at": "2026-12-22T20:27:18.934545"
     },
     {
       "id": 1208970,
@@ -2393,14 +3015,14 @@
       ],
       "posted_at": "2026-12-14T16:00:00",
       "first_seen_at": "2026-12-15T19:20:45.627565",
-      "last_seen_at": "2026-12-21T19:19:31.606489"
+      "last_seen_at": "2026-12-22T19:19:42.520413"
     },
     {
       "id": 1206603,
       "title": "党建与人事部–实习生",
       "company": "中电科技国际贸易有限公司",
       "brand": "中国电科",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/t8Pjh2d6wSSbK5SS2npjoF.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/krPbQ1Jqq9j2qjT1k1FP6nu.png",
       "company_tags": [
         "listed"
       ],
@@ -2455,14 +3077,14 @@
       ],
       "posted_at": "2026-12-14T10:28:47",
       "first_seen_at": "2026-12-14T19:19:30.984749",
-      "last_seen_at": "2026-12-21T19:19:40.928312"
+      "last_seen_at": "2026-12-22T19:19:51.901227"
     },
     {
       "id": 1206296,
       "title": "党建与人事部–实习生",
       "company": "中电科技国际贸易有限公司",
       "brand": "中国电科",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/t8Pjh2d6wSSbK5SS2npjoF.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/krPbQ1Jqq9j2qjT1k1FP6nu.png",
       "company_tags": [
         "soe"
       ],
@@ -2518,7 +3140,7 @@
       ],
       "posted_at": "2026-12-14T10:28:47",
       "first_seen_at": "2026-12-14T19:06:28.094159",
-      "last_seen_at": "2026-12-21T19:07:04.890131"
+      "last_seen_at": "2026-12-22T19:07:45.167117"
     },
     {
       "id": 1206973,
@@ -2575,14 +3197,14 @@
       ],
       "posted_at": "2026-12-14T09:47:16",
       "first_seen_at": "2026-12-14T19:34:57.416833",
-      "last_seen_at": "2026-12-21T20:20:23.648980"
+      "last_seen_at": "2026-12-22T20:28:21.914421"
     },
     {
       "id": 1207690,
       "title": "日常实习-招聘实习生-人力资源部【MJ021037】",
       "company": "滴滴",
       "brand": "滴滴",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4wZ2dD3xstX22vT4WA1M8bux.png",
       "company_tags": [
         "internet",
         "unicorn",
@@ -2628,7 +3250,7 @@
       "skills": [],
       "posted_at": "2026-12-14T09:16:15",
       "first_seen_at": "2026-12-14T20:58:36.327268",
-      "last_seen_at": "2026-12-21T20:40:41.637547"
+      "last_seen_at": "2026-12-22T20:44:22.476238"
     },
     {
       "id": 1207221,
@@ -2680,7 +3302,7 @@
       ],
       "posted_at": "2026-12-14T08:57:21",
       "first_seen_at": "2026-12-14T20:03:54.784162",
-      "last_seen_at": "2026-12-21T20:09:55.502667"
+      "last_seen_at": "2026-12-22T20:05:42.523831"
     },
     {
       "id": 1207076,
@@ -2733,14 +3355,14 @@
       ],
       "posted_at": "2026-12-14T06:42:17",
       "first_seen_at": "2026-12-14T19:53:09.417573",
-      "last_seen_at": "2026-12-21T19:53:17.347897"
+      "last_seen_at": "2026-12-22T19:51:19.928611"
     },
     {
       "id": 1208320,
       "title": "招聘实习生（深圳）(J20790)",
       "company": "传音控股",
       "brand": "传音控股",
-      "company_logo_url": "https://apply-bucket-prod.jinliqiuzhi.com/company-logos/c66c3169d4ce418ff921f0ff19dff0ed806be8f97ef5f564ca57b2701fded5c4.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2mXYLI3UD4r42RZRre3MhiKY.png",
       "company_tags": [
         "listed"
       ],
@@ -2787,7 +3409,7 @@
       ],
       "posted_at": "2026-12-14T06:08:16",
       "first_seen_at": "2026-12-14T22:18:25.875999",
-      "last_seen_at": "2026-12-21T22:10:28.429365"
+      "last_seen_at": "2026-12-22T22:08:28.408834"
     },
     {
       "id": 1207077,
@@ -2842,7 +3464,7 @@
       ],
       "posted_at": "2026-12-14T05:52:01",
       "first_seen_at": "2026-12-14T19:53:19.985289",
-      "last_seen_at": "2026-12-21T19:53:28.912052"
+      "last_seen_at": "2026-12-22T19:51:32.791256"
     },
     {
       "id": 1207445,
@@ -2892,14 +3514,14 @@
       "skills": [],
       "posted_at": "2026-12-14T03:42:20",
       "first_seen_at": "2026-12-14T20:38:53.657176",
-      "last_seen_at": "2026-12-21T20:41:02.298518"
+      "last_seen_at": "2026-12-22T20:37:17.655400"
     },
     {
       "id": 1206279,
       "title": "实习生-自招HR",
       "company": "远景动力",
       "brand": "远景动力",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/7iMlHk6X31iVuVZ2vmkxG.svg",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/225YsI212KuY2ySWsE1C7i0X.png",
       "company_tags": [
         "unicorn"
       ],
@@ -2945,14 +3567,14 @@
       ],
       "posted_at": "2026-12-14T03:42:20",
       "first_seen_at": "2026-12-14T19:04:34.170058",
-      "last_seen_at": "2026-12-21T19:05:35.833962"
+      "last_seen_at": "2026-12-22T19:06:21.442536"
     },
     {
       "id": 1207033,
       "title": "【Intern】招聘实习生",
       "company": "均胜电子",
       "brand": "均胜电子",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2Tr2YV4sISCrTxGcs48eF8D.png",
       "company_tags": [
         "unicorn",
         "listed"
@@ -3000,14 +3622,14 @@
       ],
       "posted_at": "2026-12-14T03:34:54",
       "first_seen_at": "2026-12-14T19:45:24.432070",
-      "last_seen_at": "2026-12-21T19:53:02.612564"
+      "last_seen_at": "2026-12-22T19:51:06.418509"
     },
     {
       "id": 1207700,
       "title": "Dalian_HRBP_683010000523",
       "company": "大众汽车自动变速器（大连）有限公司",
       "brand": "大众汽车自动变速器",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1YsBA24pHfYiZKmZKXmLlV.png",
       "company_tags": [
         "foreign"
       ],
@@ -3056,7 +3678,7 @@
       ],
       "posted_at": "2026-12-14T03:01:21",
       "first_seen_at": "2026-12-14T21:00:28.028542",
-      "last_seen_at": "2026-12-21T21:05:13.376455"
+      "last_seen_at": "2026-12-22T20:59:04.389007"
     },
     {
       "id": 1207756,
@@ -3113,7 +3735,7 @@
       ],
       "posted_at": "2026-12-13T16:00:00",
       "first_seen_at": "2026-12-14T21:04:59.917358",
-      "last_seen_at": "2026-12-21T20:44:42.558386"
+      "last_seen_at": "2026-12-22T19:23:05.868046"
     },
     {
       "id": 1207754,
@@ -3166,14 +3788,14 @@
       ],
       "posted_at": "2026-12-13T16:00:00",
       "first_seen_at": "2026-12-14T21:04:59.917358",
-      "last_seen_at": "2026-12-21T20:44:42.558386"
+      "last_seen_at": "2026-12-22T19:23:05.868046"
     },
     {
       "id": 1205543,
       "title": "Beijing_HR Governance & Policies Team Intern_41000892",
       "company": "大众汽车（中国）投资有限公司",
       "brand": "大众汽车投资",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1YsBA24pHfYiZKmZKXmLlV.png",
       "company_tags": [
         "foreign"
       ],
@@ -3219,14 +3841,14 @@
       ],
       "posted_at": "2026-12-11T08:53:26",
       "first_seen_at": "2026-12-11T21:48:25.743655",
-      "last_seen_at": "2026-12-21T21:05:13.376455"
+      "last_seen_at": "2026-12-22T20:59:04.389007"
     },
     {
       "id": 1203787,
       "title": "2027 Global Internship Program-Talent Development Team(J24589)",
       "company": "金风科技",
       "brand": "金风科技",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4EE97A1CYqgn1Ngto01Af4xG.png",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/b9vD8rIVuQILIzn1zPkV1.png",
       "company_tags": [
         "listed"
       ],
@@ -3274,7 +3896,7 @@
       ],
       "posted_at": "2026-12-11T04:49:42",
       "first_seen_at": "2026-12-11T17:42:57.948189",
-      "last_seen_at": "2026-12-21T20:54:23.863763"
+      "last_seen_at": "2026-12-22T21:08:23.227921"
     },
     {
       "id": 1203968,
@@ -3331,14 +3953,14 @@
       ],
       "posted_at": "2026-12-10T23:19:00.224000",
       "first_seen_at": "2026-12-11T19:04:10.688174",
-      "last_seen_at": "2026-12-21T19:10:16.289244"
+      "last_seen_at": "2026-12-22T19:12:42.090862"
     },
     {
       "id": 1204669,
       "title": "招聘实习生",
       "company": "网易",
       "brand": "网易",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/MDkQE2BqUzZ1hTvsK1QRk8p.png",
       "company_tags": [
         "internet",
         "listed"
@@ -3386,14 +4008,14 @@
       ],
       "posted_at": "2026-12-10T18:10:20",
       "first_seen_at": "2026-12-11T20:04:51.614025",
-      "last_seen_at": "2026-12-21T21:02:23.740994"
+      "last_seen_at": "2026-12-22T21:04:24.408932"
     },
     {
       "id": 1205087,
       "title": "HRBP助理",
       "company": "超聚变",
       "brand": "超聚变",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1TzIk93Rcr2J31fDiE2hn5Hr.webp",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2ALuK74spr6S14KU8A3AJHm9.png",
       "company_tags": [
         "unicorn",
         "foreign",
@@ -3430,14 +4052,14 @@
       "skills": [],
       "posted_at": "2026-12-10T16:00:00",
       "first_seen_at": "2026-12-11T20:52:13.989904",
-      "last_seen_at": "2026-12-21T19:50:57.854493"
+      "last_seen_at": "2026-12-22T20:34:52.418775"
     },
     {
       "id": 1205083,
       "title": "HRBP助理",
       "company": "超聚变",
       "brand": "超聚变",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1TzIk93Rcr2J31fDiE2hn5Hr.webp",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2ALuK74spr6S14KU8A3AJHm9.png",
       "company_tags": [
         "unicorn",
         "foreign",
@@ -3474,14 +4096,14 @@
       "skills": [],
       "posted_at": "2026-12-10T16:00:00",
       "first_seen_at": "2026-12-11T20:52:13.989904",
-      "last_seen_at": "2026-12-21T19:50:57.854493"
+      "last_seen_at": "2026-12-22T20:34:52.418775"
     },
     {
       "id": 1203103,
       "title": "人事数字化实习生",
       "company": "博世集团",
       "brand": "博世",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/48cocE30inch2ndwNd2ycOw5.png",
       "company_tags": [
         "foreign"
       ],
@@ -3539,7 +4161,7 @@
       ],
       "posted_at": "2026-12-10T08:46:46",
       "first_seen_at": "2026-12-11T04:54:12.074288",
-      "last_seen_at": "2026-12-21T21:26:51.665763"
+      "last_seen_at": "2026-12-22T21:18:48.690735"
     },
     {
       "id": 1203285,
@@ -3592,7 +4214,7 @@
       ],
       "posted_at": "2026-12-10T03:12:44",
       "first_seen_at": "2026-12-11T05:35:25.851211",
-      "last_seen_at": "2026-12-21T21:25:00.102830"
+      "last_seen_at": "2026-12-22T21:18:49.498990"
     },
     {
       "id": 1202409,
@@ -3643,14 +4265,14 @@
       ],
       "posted_at": "2026-12-10T02:00:01",
       "first_seen_at": "2026-12-10T20:34:27.204256",
-      "last_seen_at": "2026-12-21T20:15:16.969819"
+      "last_seen_at": "2026-12-22T20:52:44.982008"
     },
     {
       "id": 1201850,
       "title": "人力资源-校园招聘实习生",
       "company": "库洛游戏",
       "brand": "库洛游戏",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/48atN51LgNSC1nF92cQ6BLX.png",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4vYTec2mGVKP23SFo0AYUM0.png",
       "company_tags": [
         "unicorn"
       ],
@@ -3697,7 +4319,7 @@
       ],
       "posted_at": "2026-12-09T20:11:52.346000",
       "first_seen_at": "2026-12-10T19:23:36.085352",
-      "last_seen_at": "2026-12-21T21:38:16.125588"
+      "last_seen_at": "2026-12-22T19:16:10.830253"
     },
     {
       "id": 1202689,
@@ -3748,7 +4370,7 @@
       ],
       "posted_at": "2026-12-09T16:00:00",
       "first_seen_at": "2026-12-10T20:55:21.275468",
-      "last_seen_at": "2026-12-21T20:32:52.015643"
+      "last_seen_at": "2026-12-22T20:43:03.338143"
     },
     {
       "id": 1202688,
@@ -3809,7 +4431,7 @@
       ],
       "posted_at": "2026-12-09T16:00:00",
       "first_seen_at": "2026-12-10T20:55:21.275468",
-      "last_seen_at": "2026-12-21T20:32:52.015643"
+      "last_seen_at": "2026-12-22T20:43:03.338143"
     },
     {
       "id": 1200182,
@@ -3863,14 +4485,14 @@
       ],
       "posted_at": "2026-12-09T08:49:57",
       "first_seen_at": "2026-12-09T20:24:58.604253",
-      "last_seen_at": "2026-12-21T19:17:05.626628"
+      "last_seen_at": "2026-12-22T19:44:22.691800"
     },
     {
       "id": 1200342,
       "title": "HR实习生（招聘方向）",
       "company": "网易",
       "brand": "网易",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/MDkQE2BqUzZ1hTvsK1QRk8p.png",
       "company_tags": [
         "internet",
         "listed"
@@ -3917,7 +4539,7 @@
       ],
       "posted_at": "2026-12-08T18:20:59",
       "first_seen_at": "2026-12-09T20:34:32.718219",
-      "last_seen_at": "2026-12-21T21:02:23.740994"
+      "last_seen_at": "2026-12-22T21:04:24.408932"
     },
     {
       "id": 1201011,
@@ -3972,7 +4594,7 @@
       ],
       "posted_at": "2026-12-08T16:00:00",
       "first_seen_at": "2026-12-09T21:16:46.840735",
-      "last_seen_at": "2026-12-21T20:44:42.558386"
+      "last_seen_at": "2026-12-22T19:23:05.868046"
     },
     {
       "id": 1200765,
@@ -4030,14 +4652,14 @@
       ],
       "posted_at": "2026-12-08T16:00:00",
       "first_seen_at": "2026-12-09T21:01:53.253267",
-      "last_seen_at": "2026-12-21T20:54:24.414170"
+      "last_seen_at": "2026-12-22T20:58:23.961838"
     },
     {
       "id": 1200053,
       "title": "运营管理中台-采购行政实习生（J107878）",
       "company": "百度",
       "brand": "百度",
-      "company_logo_url": "https://www.baidu.com/favicon.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/kmj3A3Y0D8x2JXwAWICwNE.png",
       "company_tags": [
         "internet",
         "listed"
@@ -4090,14 +4712,14 @@
       ],
       "posted_at": "2026-12-08T16:00:00",
       "first_seen_at": "2026-12-09T20:15:57.880960",
-      "last_seen_at": "2026-12-21T21:39:20.955723"
+      "last_seen_at": "2026-12-22T20:21:01.748749"
     },
     {
       "id": 1198868,
       "title": "培训部实习生",
       "company": "艾伯维",
       "brand": "艾伯维",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1NqK374AGRTP4vtRv81sUEFe.png",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3SboOy2KcSWo1NcC6d1syfe4.png",
       "company_tags": [
         "foreign"
       ],
@@ -4145,7 +4767,7 @@
       ],
       "posted_at": "2026-12-08T16:00:00",
       "first_seen_at": "2026-12-09T19:07:53.253911",
-      "last_seen_at": "2026-12-21T19:17:06.600891"
+      "last_seen_at": "2026-12-22T19:19:08.476948"
     },
     {
       "id": 1198028,
@@ -4200,14 +4822,14 @@
       "skills": [],
       "posted_at": "2026-12-08T13:37:01.758984",
       "first_seen_at": "2026-12-08T20:31:27.265044",
-      "last_seen_at": "2026-12-21T20:56:23.679658"
+      "last_seen_at": "2026-12-22T20:58:23.330726"
     },
     {
       "id": 1199956,
       "title": "恒瑞医药HR实习生",
       "company": "恒瑞医药",
       "brand": "恒瑞医药",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2VAR0j1DSQJa4jLRmC1cuPl.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3aFZyj3wuHLD2Iz7el16BuVp.png",
       "company_tags": [
         "listed"
       ],
@@ -4251,14 +4873,14 @@
       ],
       "posted_at": "2026-12-08T11:03:52",
       "first_seen_at": "2026-12-09T20:05:26.044904",
-      "last_seen_at": "2026-12-21T19:44:30.890476"
+      "last_seen_at": "2026-12-22T19:42:23.051769"
     },
     {
       "id": 1199884,
       "title": "恒瑞医药HR实习生",
       "company": "恒瑞医药",
       "brand": "恒瑞医药",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2VAR0j1DSQJa4jLRmC1cuPl.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3aFZyj3wuHLD2Iz7el16BuVp.png",
       "company_tags": [
         "listed"
       ],
@@ -4302,14 +4924,14 @@
       ],
       "posted_at": "2026-12-08T11:03:52",
       "first_seen_at": "2026-12-09T19:58:55.902216",
-      "last_seen_at": "2026-12-21T19:38:45.497856"
+      "last_seen_at": "2026-12-22T19:36:51.388269"
     },
     {
       "id": 1197947,
       "title": "技术培训实习生",
       "company": "特斯拉",
       "brand": "特斯拉",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4E1tmE19H3TL1MZOV5dW9Qj.png",
       "company_tags": [
         "foreign"
       ],
@@ -4354,7 +4976,7 @@
       ],
       "posted_at": "2026-12-08T09:37:50",
       "first_seen_at": "2026-12-08T20:24:59.312132",
-      "last_seen_at": "2026-12-21T20:45:38.068142"
+      "last_seen_at": "2026-12-22T20:39:38.772178"
     },
     {
       "id": 1196897,
@@ -4416,14 +5038,14 @@
       ],
       "posted_at": "2026-12-08T06:36:09",
       "first_seen_at": "2026-12-08T19:26:47.999757",
-      "last_seen_at": "2026-12-21T21:06:38.645895"
+      "last_seen_at": "2026-12-22T21:16:38.343590"
     },
     {
       "id": 1200146,
       "title": "北京-人力实习生-北京办公（仅实习）",
       "company": "致同会计师事务所（特殊普通合伙）",
       "brand": "致同会计师事务所",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4iZire36yNoO4ilfJz1Ftj4i.png",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1bfYic4amcur1RPRnk23dHie.png",
       "company_tags": [],
       "url": "https://grantthornton.zhiye.com/campus/detail?jobAdId=c3e27d86-ae3c-4752-9645-62c71195ed16",
       "status": "open",
@@ -4468,7 +5090,7 @@
       ],
       "posted_at": "2026-12-08T05:46:26",
       "first_seen_at": "2026-12-09T20:20:10.942897",
-      "last_seen_at": "2026-12-21T19:13:39.551997"
+      "last_seen_at": "2026-12-22T19:41:20.694904"
     },
     {
       "id": 1196704,
@@ -4519,7 +5141,7 @@
       ],
       "posted_at": "2026-12-08T04:10:51",
       "first_seen_at": "2026-12-08T19:17:10.050044",
-      "last_seen_at": "2026-12-21T20:09:55.502667"
+      "last_seen_at": "2026-12-22T20:05:42.523831"
     },
     {
       "id": 1197550,
@@ -4579,14 +5201,14 @@
       ],
       "posted_at": "2026-12-08T03:18:24",
       "first_seen_at": "2026-12-08T20:02:22.765619",
-      "last_seen_at": "2026-12-21T20:41:02.298518"
+      "last_seen_at": "2026-12-22T20:37:17.655400"
     },
     {
       "id": 1196381,
       "title": "实习生-HR(OD&EV BU HRBP)",
       "company": "远景能源",
       "brand": "远景能源",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/7iMlHk6X31iVuVZ2vmkxG.svg",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/225YsI212KuY2ySWsE1C7i0X.png",
       "company_tags": [
         "unicorn"
       ],
@@ -4639,14 +5261,14 @@
       ],
       "posted_at": "2026-12-08T03:18:24",
       "first_seen_at": "2026-12-08T19:02:43.008314",
-      "last_seen_at": "2026-12-21T19:05:35.833962"
+      "last_seen_at": "2026-12-22T19:06:21.442536"
     },
     {
       "id": 1197923,
       "title": "HRBP实习生",
       "company": "吉利控股集团",
       "brand": "吉利控股集团",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1GIRzb16XFKeKvQs72hOXjv.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1ujriL1zTsnw22AOGF1AKfIt.png",
       "company_tags": [],
       "url": "https://app.mokahr.com/campus-recruitment/geely/78436#/job/915c1fe1-e184-4780-8d80-21bb49408a6e",
       "status": "open",
@@ -4695,7 +5317,7 @@
       ],
       "posted_at": "2026-12-08T03:03:21",
       "first_seen_at": "2026-12-08T20:22:40.462076",
-      "last_seen_at": "2026-12-21T20:54:57.970123"
+      "last_seen_at": "2026-12-22T20:48:45.613172"
     },
     {
       "id": 1196345,
@@ -4752,7 +5374,7 @@
       ],
       "posted_at": "2026-12-08T03:01:38",
       "first_seen_at": "2026-12-08T19:01:01.461035",
-      "last_seen_at": "2026-12-21T19:03:09.745741"
+      "last_seen_at": "2026-12-22T19:03:12.113476"
     },
     {
       "id": 1196742,
@@ -4806,14 +5428,14 @@
       ],
       "posted_at": "2026-12-07T08:31:29",
       "first_seen_at": "2026-12-08T19:17:10.050044",
-      "last_seen_at": "2026-12-21T20:09:55.502667"
+      "last_seen_at": "2026-12-22T20:05:42.523831"
     },
     {
       "id": 1195383,
       "title": "企业文化实习生",
       "company": "中微半导体设备（上海）股份有限公司",
       "brand": "中微半导体设备",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3JAS7WgVO6u1LYhBvcIqMf.png",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4AF3Lk45SKW22h8uJu3sFlS0.png",
       "company_tags": [
         "foreign",
         "listed"
@@ -4867,7 +5489,7 @@
       ],
       "posted_at": "2026-12-07T05:38:45",
       "first_seen_at": "2026-12-07T20:15:54.927078",
-      "last_seen_at": "2026-12-21T19:12:45.341690"
+      "last_seen_at": "2026-12-22T19:12:18.164215"
     },
     {
       "id": 1196156,
@@ -4926,7 +5548,7 @@
       ],
       "posted_at": "2026-12-07T03:31:08",
       "first_seen_at": "2026-12-07T21:10:40.984987",
-      "last_seen_at": "2026-12-21T20:09:02.195269"
+      "last_seen_at": "2026-12-22T20:10:10.421888"
     },
     {
       "id": 1194811,
@@ -4982,7 +5604,7 @@
       ],
       "posted_at": "2026-12-07T03:16:07",
       "first_seen_at": "2026-12-07T19:31:50.940634",
-      "last_seen_at": "2026-12-21T19:22:48.073359"
+      "last_seen_at": "2026-12-22T19:22:49.455484"
     },
     {
       "id": 1194393,
@@ -5039,7 +5661,7 @@
       ],
       "posted_at": "2026-12-07T03:16:07",
       "first_seen_at": "2026-12-07T19:08:34.183540",
-      "last_seen_at": "2026-12-21T19:07:59.413136"
+      "last_seen_at": "2026-12-22T19:08:16.549066"
     },
     {
       "id": 1194282,
@@ -5096,14 +5718,14 @@
       ],
       "posted_at": "2026-12-07T03:16:07",
       "first_seen_at": "2026-12-07T19:04:51.047147",
-      "last_seen_at": "2026-12-21T19:05:08.707749"
+      "last_seen_at": "2026-12-22T19:04:38.184581"
     },
     {
       "id": 1194531,
       "title": "【集团】HRBP实习生",
       "company": "极兔速递",
       "brand": "极兔速递",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3NH4wW1Iud0I1yl6sjvEVRh.png",
       "company_tags": [
         "unicorn",
         "listed"
@@ -5156,7 +5778,7 @@
       ],
       "posted_at": "2026-12-06T18:21:49.221000",
       "first_seen_at": "2026-12-07T19:20:11.410445",
-      "last_seen_at": "2026-12-21T19:15:31.833997"
+      "last_seen_at": "2026-12-22T19:13:35.257730"
     },
     {
       "id": 1194858,
@@ -5205,7 +5827,7 @@
       "skills": [],
       "posted_at": "2026-12-06T16:00:00",
       "first_seen_at": "2026-12-07T19:34:41.502478",
-      "last_seen_at": "2026-12-21T19:25:03.646825"
+      "last_seen_at": "2026-12-22T19:25:05.466364"
     },
     {
       "id": 1193013,
@@ -5258,14 +5880,14 @@
       ],
       "posted_at": "2026-12-04T10:16:47",
       "first_seen_at": "2026-12-04T20:43:24.848903",
-      "last_seen_at": "2026-12-21T20:09:55.502667"
+      "last_seen_at": "2026-12-22T20:05:42.523831"
     },
     {
       "id": 1193372,
       "title": "师资选聘实习生16",
       "company": "好未来集团",
       "brand": "好未来集团",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1MEWRw1Uf2rC2GYask4bMvHz.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1sk84y4yJefN3fDgRMixyB3.png",
       "company_tags": [
         "listed"
       ],
@@ -5389,14 +6011,14 @@
       ],
       "posted_at": "2026-12-04T06:38:52",
       "first_seen_at": "2026-12-04T21:46:38.038875",
-      "last_seen_at": "2026-12-21T22:16:28.452083"
+      "last_seen_at": "2026-12-22T22:14:58.075965"
     },
     {
       "id": 1192791,
       "title": "HR实习生(J10540)",
       "company": "科济药业",
       "brand": "科济药业",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3II9V52YDHJn2Osi173VjWAB.png",
       "company_tags": [
         "listed"
       ],
@@ -5442,7 +6064,7 @@
       ],
       "posted_at": "2026-12-03T16:00:00",
       "first_seen_at": "2026-12-04T20:27:50.424392",
-      "last_seen_at": "2026-12-21T19:59:42.228098"
+      "last_seen_at": "2026-12-22T19:12:24.243896"
     },
     {
       "id": 1191406,
@@ -5496,7 +6118,7 @@
       ],
       "posted_at": "2026-12-03T06:30:20",
       "first_seen_at": "2026-12-03T19:45:16.383998",
-      "last_seen_at": "2026-12-21T22:26:45.866522"
+      "last_seen_at": "2026-12-22T22:25:33.250327"
     },
     {
       "id": 1191081,
@@ -5547,14 +6169,14 @@
       ],
       "posted_at": "2026-12-03T05:19:59.526638",
       "first_seen_at": "2026-12-03T19:17:35.858136",
-      "last_seen_at": "2026-12-21T22:16:46.029274"
+      "last_seen_at": "2026-12-22T22:16:49.268580"
     },
     {
       "id": 1189213,
       "title": "培训实习生",
       "company": "美团",
       "brand": "美团",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1AB4jd21TZZA199bFrzRlf.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3cAZJK1BQ1LPpEMFi4eaXWh.png",
       "company_tags": [
         "internet",
         "unicorn",
@@ -5607,7 +6229,7 @@
       ],
       "posted_at": "2026-12-02T22:27:24",
       "first_seen_at": "2026-12-03T18:07:54.050880",
-      "last_seen_at": "2026-12-21T20:51:18.759543"
+      "last_seen_at": "2026-12-22T20:27:18.934545"
     },
     {
       "id": 1186128,
@@ -5658,7 +6280,7 @@
       "skills": [],
       "posted_at": "2026-12-02T16:00:00",
       "first_seen_at": "2026-12-03T16:35:14.692047",
-      "last_seen_at": "2026-12-21T19:25:26.327494"
+      "last_seen_at": "2026-12-22T19:25:27.102153"
     },
     {
       "id": 1185945,
@@ -5709,7 +6331,7 @@
       "skills": [],
       "posted_at": "2026-12-02T16:00:00",
       "first_seen_at": "2026-12-03T16:32:26.083310",
-      "last_seen_at": "2026-12-21T19:22:13.979718"
+      "last_seen_at": "2026-12-22T19:22:15.872487"
     },
     {
       "id": 1183840,
@@ -5758,7 +6380,7 @@
       "skills": [],
       "posted_at": "2026-12-02T16:00:00",
       "first_seen_at": "2026-12-03T16:01:45.861153",
-      "last_seen_at": "2026-12-21T19:01:07.403764"
+      "last_seen_at": "2026-12-22T19:01:09.974758"
     },
     {
       "id": 1191112,
@@ -5816,7 +6438,7 @@
       ],
       "posted_at": "2026-12-02T14:38:08",
       "first_seen_at": "2026-12-03T19:21:20.533051",
-      "last_seen_at": "2026-12-21T22:28:48.659047"
+      "last_seen_at": "2026-12-22T22:28:55.633103"
     },
     {
       "id": 1189618,
@@ -5867,14 +6489,14 @@
       "skills": [],
       "posted_at": "2026-12-02T09:58:01",
       "first_seen_at": "2026-12-03T18:19:51.303537",
-      "last_seen_at": "2026-12-21T21:40:23.758482"
+      "last_seen_at": "2026-12-22T21:34:22.165984"
     },
     {
       "id": 1189914,
       "title": "人力资源实习生(J11823)",
       "company": "君实生物",
       "brand": "君实生物",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3y6ZpawffHSxyPGD4ktER6.png",
       "company_tags": [
         "listed"
       ],
@@ -5930,7 +6552,7 @@
       ],
       "posted_at": "2026-12-02T07:33:47",
       "first_seen_at": "2026-12-03T18:29:47.435800",
-      "last_seen_at": "2026-12-21T21:50:51.223125"
+      "last_seen_at": "2026-12-22T21:46:36.370360"
     },
     {
       "id": 1189489,
@@ -5986,14 +6608,14 @@
       ],
       "posted_at": "2026-12-02T06:33:44",
       "first_seen_at": "2026-12-03T18:15:58.232978",
-      "last_seen_at": "2026-12-21T20:17:56.793497"
+      "last_seen_at": "2026-12-22T20:13:34.666434"
     },
     {
       "id": 1190641,
       "title": "HR实习生（游戏招聘）",
       "company": "网易",
       "brand": "网易",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/MDkQE2BqUzZ1hTvsK1QRk8p.png",
       "company_tags": [
         "internet",
         "listed"
@@ -6040,7 +6662,7 @@
       ],
       "posted_at": "2026-12-02T01:45:09",
       "first_seen_at": "2026-12-03T18:49:02.253326",
-      "last_seen_at": "2026-12-21T21:02:23.740994"
+      "last_seen_at": "2026-12-22T21:04:24.408932"
     },
     {
       "id": 1186180,
@@ -6089,67 +6711,14 @@
       "skills": [],
       "posted_at": "2026-12-02T00:23:49.907000",
       "first_seen_at": "2026-12-03T16:37:52.107582",
-      "last_seen_at": "2026-12-21T19:25:03.337049"
-    },
-    {
-      "id": 1189567,
-      "title": "日常实习-文化实习生-人力资源部【MJ020943】",
-      "company": "滴滴",
-      "brand": "滴滴",
-      "company_logo_url": null,
-      "company_tags": [
-        "internet",
-        "unicorn",
-        "listed"
-      ],
-      "url": "https://app.mokahr.com/social-recruitment/didiglobal/6222#/job/6c1d24b1-992b-4ea9-b4e3-5c3d1d302fd7",
-      "status": "open",
-      "cities": [],
-      "locations": [],
-      "recruit_type": "intern",
-      "category": "人力/财务/行政",
-      "subcategory": "人力资源",
-      "category_l3": "企业文化",
-      "education_min": null,
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "互联网/软件"
-      ],
-      "majors": [],
-      "graduation_requirement": null,
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "文化思考深度和感知能力",
-        "创意能力",
-        "文字功底",
-        "视频创意",
-        "项目管理",
-        "资源获取",
-        "协调的能力",
-        "沟通谈判能力",
-        "人际交往能力"
-      ],
-      "posted_at": "2026-12-01T10:52:55",
-      "first_seen_at": "2026-12-03T18:15:58.957010",
-      "last_seen_at": "2026-12-21T20:40:41.637547"
+      "last_seen_at": "2026-12-22T19:40:54.097054"
     },
     {
       "id": 1191059,
       "title": "Beijing_HR department Intern_50012908",
       "company": "大众汽车（中国）投资有限公司",
       "brand": "大众汽车投资",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1YsBA24pHfYiZKmZKXmLlV.png",
       "company_tags": [
         "foreign"
       ],
@@ -6195,14 +6764,14 @@
       ],
       "posted_at": "2026-12-01T08:56:06",
       "first_seen_at": "2026-12-03T19:15:25.452475",
-      "last_seen_at": "2026-12-21T21:05:13.376455"
+      "last_seen_at": "2026-12-22T20:59:04.389007"
     },
     {
       "id": 1190483,
       "title": "PWA队伍运营实习生",
       "company": "平安集团",
       "brand": "中国平安",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/19eU062Lch9i4cHFoG4A0mSI.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2QE0wb3iS9dY3xwaeEN9XxT.png",
       "company_tags": [
         "listed"
       ],
@@ -6254,14 +6823,14 @@
       ],
       "posted_at": "2026-12-01T08:10:40",
       "first_seen_at": "2026-12-03T18:47:01.815916",
-      "last_seen_at": "2026-12-21T20:53:14.040452"
+      "last_seen_at": "2026-12-22T20:39:08.394436"
     },
     {
       "id": 1186527,
       "title": "78458 HR Intern-TA",
       "company": "伊顿中国",
       "brand": "伊顿中国",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/7UENs1WwlRbNdLcF2STgsc.png",
       "company_tags": [
         "foreign"
       ],
@@ -6300,7 +6869,7 @@
       ],
       "posted_at": "2026-12-01T05:39:56",
       "first_seen_at": "2026-12-03T16:50:34.147900",
-      "last_seen_at": "2026-12-21T19:45:52.218032"
+      "last_seen_at": "2026-12-22T19:43:06.219499"
     },
     {
       "id": 1191108,
@@ -6349,14 +6918,14 @@
       ],
       "posted_at": "2026-12-01T05:16:36",
       "first_seen_at": "2026-12-03T19:21:06.241021",
-      "last_seen_at": "2026-12-21T22:18:37.846295"
+      "last_seen_at": "2026-12-22T22:18:42.607137"
     },
     {
       "id": 1189307,
       "title": "培训实习生-HR",
       "company": "美团",
       "brand": "美团",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1AB4jd21TZZA199bFrzRlf.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3cAZJK1BQ1LPpEMFi4eaXWh.png",
       "company_tags": [
         "internet",
         "unicorn",
@@ -6411,7 +6980,7 @@
       ],
       "posted_at": "2026-11-30T22:37:51",
       "first_seen_at": "2026-12-03T18:07:54.050880",
-      "last_seen_at": "2026-12-21T20:51:18.759543"
+      "last_seen_at": "2026-12-22T20:27:18.934545"
     },
     {
       "id": 1188944,
@@ -6460,14 +7029,14 @@
       ],
       "posted_at": "2026-11-30T16:00:00",
       "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-21T20:56:22.838487"
+      "last_seen_at": "2026-12-22T20:19:18.657750"
     },
     {
       "id": 1183744,
       "title": "人事实习生",
       "company": "大联大控股",
       "brand": "大联大控股",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2Qlehl3eDNya37WoKb4uuouz.png",
       "company_tags": [
         "listed"
       ],
@@ -6516,14 +7085,14 @@
       ],
       "posted_at": "2026-11-30T15:08:05",
       "first_seen_at": "2026-11-30T23:15:00.731103",
-      "last_seen_at": "2026-12-21T22:33:04.418365"
+      "last_seen_at": "2026-12-22T22:30:42.935794"
     },
     {
       "id": 1181219,
       "title": "队伍管理岗实习生",
       "company": "平安集团",
       "brand": "中国平安",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/19eU062Lch9i4cHFoG4A0mSI.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2QE0wb3iS9dY3xwaeEN9XxT.png",
       "company_tags": [
         "listed"
       ],
@@ -6572,14 +7141,14 @@
       ],
       "posted_at": "2026-11-30T14:46:35",
       "first_seen_at": "2026-11-30T19:12:27.519117",
-      "last_seen_at": "2026-12-21T20:53:14.040452"
+      "last_seen_at": "2026-12-22T20:39:08.394436"
     },
     {
       "id": 1180653,
       "title": "FY27-文旅实习生（人力方向）(J61363)",
       "company": "新东方",
       "brand": "新东方",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/12aOXN1yoZWb4jYffz1rReDk.png",
       "company_tags": [
         "listed"
       ],
@@ -6621,7 +7190,7 @@
       "skills": [],
       "posted_at": "2026-11-30T11:55:04",
       "first_seen_at": "2026-11-30T19:02:41.805243",
-      "last_seen_at": "2026-12-21T19:07:32.339342"
+      "last_seen_at": "2026-12-22T19:33:51.354115"
     },
     {
       "id": 1183755,
@@ -6676,14 +7245,14 @@
       ],
       "posted_at": "2026-11-30T11:14:49",
       "first_seen_at": "2026-11-30T23:16:32.700974",
-      "last_seen_at": "2026-12-21T22:10:41.652331"
+      "last_seen_at": "2026-12-22T22:10:52.961397"
     },
     {
       "id": 1183634,
       "title": "人力资源实习生(J12301)",
       "company": "诺瓦星云",
       "brand": "诺瓦星云",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3vjctx3cdNiIWHp7L39rlPM.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/GwUQs41o0Zl1kZybn44sZk.png",
       "company_tags": [
         "unicorn",
         "listed"
@@ -6738,14 +7307,14 @@
       ],
       "posted_at": "2026-11-30T10:39:50",
       "first_seen_at": "2026-11-30T22:51:20.416331",
-      "last_seen_at": "2026-12-21T22:03:21.380854"
+      "last_seen_at": "2026-12-22T22:02:30.779381"
     },
     {
       "id": 1180619,
       "title": "人事实习生",
       "company": "杭萧钢构股份有限公司",
       "brand": "杭萧钢构",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1q9e901LvRur2rbT0MzBuWj.png",
       "company_tags": [
         "listed"
       ],
@@ -6791,14 +7360,14 @@
       ],
       "posted_at": "2026-11-30T10:12:40",
       "first_seen_at": "2026-11-30T19:00:18.136778",
-      "last_seen_at": "2026-12-21T20:56:22.838487"
+      "last_seen_at": "2026-12-22T20:19:18.657750"
     },
     {
       "id": 1180686,
       "title": "研发学习发展实习生",
       "company": "美团",
       "brand": "美团",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1AB4jd21TZZA199bFrzRlf.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3cAZJK1BQ1LPpEMFi4eaXWh.png",
       "company_tags": [
         "internet",
         "unicorn",
@@ -6848,14 +7417,14 @@
       ],
       "posted_at": "2026-11-30T09:41:24",
       "first_seen_at": "2026-11-30T19:03:04.770413",
-      "last_seen_at": "2026-12-21T20:51:18.759543"
+      "last_seen_at": "2026-12-22T20:27:18.934545"
     },
     {
       "id": 1180324,
       "title": "hrbp实习生",
       "company": "孩子王",
       "brand": "孩子王",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1jUSju3w4PO340vCz52CbuyQ.png",
       "company_tags": [
         "unicorn",
         "foreign",
@@ -6905,7 +7474,7 @@
       ],
       "posted_at": "2026-11-30T03:25:08",
       "first_seen_at": "2026-11-30T19:01:11.537932",
-      "last_seen_at": "2026-12-21T20:52:22.307794"
+      "last_seen_at": "2026-12-22T20:50:50.860600"
     },
     {
       "id": 1181300,
@@ -6957,14 +7526,14 @@
       ],
       "posted_at": "2026-11-30T00:00:00",
       "first_seen_at": "2026-11-30T19:15:22.755018",
-      "last_seen_at": "2026-12-21T20:54:24.414170"
+      "last_seen_at": "2026-12-22T20:58:23.961838"
     },
     {
       "id": 1180144,
       "title": "人才测评实习生自招",
       "company": "北京上为咨询有限公司",
       "brand": "北京上为咨询",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4mx5ST1TWwXB2DraWC124som.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/hFlsl28ynuP1kaMkj1qUeTj.png",
       "company_tags": [],
       "url": "https://www.iguopin.com/job/detail?id=229366445107056634",
       "status": "open",
@@ -7015,7 +7584,7 @@
       ],
       "posted_at": "2026-11-30T00:00:00",
       "first_seen_at": "2026-11-30T19:00:18.136778",
-      "last_seen_at": "2026-12-21T20:56:22.838487"
+      "last_seen_at": "2026-12-22T20:19:18.657750"
     },
     {
       "id": 1179769,
@@ -7065,14 +7634,14 @@
       "skills": [],
       "posted_at": "2026-11-28T14:42:47",
       "first_seen_at": "2026-11-28T22:28:44.534590",
-      "last_seen_at": "2026-12-21T21:56:23.038933"
+      "last_seen_at": "2026-12-22T21:52:21.635146"
     },
     {
       "id": 1176974,
       "title": "人力实习生",
       "company": "好未来集团",
       "brand": "好未来集团",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1MEWRw1Uf2rC2GYask4bMvHz.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1sk84y4yJefN3fDgRMixyB3.png",
       "company_tags": [
         "listed"
       ],
@@ -7172,14 +7741,14 @@
       ],
       "posted_at": "2026-11-27T17:10:36",
       "first_seen_at": "2026-11-27T19:00:20.958260",
-      "last_seen_at": "2026-12-21T20:09:55.502667"
+      "last_seen_at": "2026-12-22T20:05:42.523831"
     },
     {
       "id": 1176972,
       "title": "招聘实习生2-1127",
       "company": "好未来集团",
       "brand": "好未来集团",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1MEWRw1Uf2rC2GYask4bMvHz.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1sk84y4yJefN3fDgRMixyB3.png",
       "company_tags": [
         "listed"
       ],
@@ -7274,14 +7843,14 @@
       ],
       "posted_at": "2026-11-27T11:03:15",
       "first_seen_at": "2026-11-27T20:54:27.450440",
-      "last_seen_at": "2026-12-21T20:35:37.179764"
+      "last_seen_at": "2026-12-22T20:32:37.006214"
     },
     {
       "id": 1178812,
       "title": "HRBP实习生（深圳）-日常实习",
       "company": "途游游戏",
       "brand": "途游游戏",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1mvOwlwflmg89bFT42JVbv.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1CkFep29Zjem2FSIkuWftSk.png",
       "company_tags": [
         "unicorn"
       ],
@@ -7331,14 +7900,14 @@
       ],
       "posted_at": "2026-11-27T10:34:08",
       "first_seen_at": "2026-11-27T21:36:00.583189",
-      "last_seen_at": "2026-12-21T21:11:21.006508"
+      "last_seen_at": "2026-12-22T21:01:55.821206"
     },
     {
       "id": 1178806,
       "title": "HRBP实习生（深圳）-日常实习",
       "company": "在线途游（北京）科技有限公司",
       "brand": "途游游戏",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1mvOwlwflmg89bFT42JVbv.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1CkFep29Zjem2FSIkuWftSk.png",
       "company_tags": [
         "internet",
         "unicorn"
@@ -7389,14 +7958,14 @@
       ],
       "posted_at": "2026-11-27T10:34:08",
       "first_seen_at": "2026-11-27T21:35:45.942368",
-      "last_seen_at": "2026-12-21T21:09:32.796867"
+      "last_seen_at": "2026-12-22T21:01:43.039693"
     },
     {
       "id": 1178842,
       "title": "【2027届可转正实习】HRIS专员",
       "company": "搜狐畅游",
       "brand": "搜狐畅游",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/avQC13j2vR3IIRj63eKUHF.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/s5xpD1ZY0IH4iG2006DxUu.png",
       "company_tags": [
         "listed"
       ],
@@ -7446,7 +8015,7 @@
       ],
       "posted_at": "2026-11-27T10:19:55",
       "first_seen_at": "2026-11-27T21:39:27.062063",
-      "last_seen_at": "2026-12-21T19:12:24.685199"
+      "last_seen_at": "2026-12-22T19:11:55.481537"
     },
     {
       "id": 1180620,
@@ -7502,14 +8071,14 @@
       ],
       "posted_at": "2026-11-27T08:00:00",
       "first_seen_at": "2026-11-30T19:00:18.136778",
-      "last_seen_at": "2026-12-21T20:56:22.838487"
+      "last_seen_at": "2026-12-22T20:19:18.657750"
     },
     {
       "id": 1176226,
       "title": "人力资源实习生-员工关系",
       "company": "北芯生命",
       "brand": "北芯生命",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3LGFdN2ofyaw1TX9X944jkyS.png",
       "company_tags": [
         "unicorn",
         "foreign",
@@ -7553,7 +8122,7 @@
       "skills": [],
       "posted_at": "2026-11-26T16:42:35",
       "first_seen_at": "2026-11-26T22:54:05.748875",
-      "last_seen_at": "2026-12-21T21:49:00.833361"
+      "last_seen_at": "2026-12-22T21:42:28.512726"
     },
     {
       "id": 1173653,
@@ -7610,7 +8179,7 @@
       ],
       "posted_at": "2026-11-26T13:42:30",
       "first_seen_at": "2026-11-26T19:00:20.958302",
-      "last_seen_at": "2026-12-21T20:09:55.502667"
+      "last_seen_at": "2026-12-22T20:05:42.523831"
     },
     {
       "id": 1175665,
@@ -7666,7 +8235,7 @@
       ],
       "posted_at": "2026-11-26T10:02:49",
       "first_seen_at": "2026-11-26T21:15:20.496411",
-      "last_seen_at": "2026-12-21T19:06:53.378414"
+      "last_seen_at": "2026-12-22T19:06:36.744492"
     },
     {
       "id": 1175693,
@@ -7722,7 +8291,7 @@
       ],
       "posted_at": "2026-11-26T00:00:00",
       "first_seen_at": "2026-11-26T21:21:21.396747",
-      "last_seen_at": "2026-12-21T19:13:16.525623"
+      "last_seen_at": "2026-12-22T19:13:15.045366"
     },
     {
       "id": 1175692,
@@ -7778,7 +8347,7 @@
       ],
       "posted_at": "2026-11-26T00:00:00",
       "first_seen_at": "2026-11-26T21:21:21.396747",
-      "last_seen_at": "2026-12-21T19:13:16.525623"
+      "last_seen_at": "2026-12-22T19:13:15.045366"
     },
     {
       "id": 1175660,
@@ -7834,14 +8403,14 @@
       ],
       "posted_at": "2026-11-26T00:00:00",
       "first_seen_at": "2026-11-26T21:13:29.832476",
-      "last_seen_at": "2026-12-21T19:15:38.057811"
+      "last_seen_at": "2026-12-22T19:15:40.590592"
     },
     {
       "id": 1171094,
       "title": "招聘实习生(MJ020886)",
       "company": "滴滴",
       "brand": "滴滴",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4wZ2dD3xstX22vT4WA1M8bux.png",
       "company_tags": [
         "internet",
         "unicorn",
@@ -7889,14 +8458,14 @@
       ],
       "posted_at": "2026-11-25T17:48:48",
       "first_seen_at": "2026-11-25T19:16:37.734270",
-      "last_seen_at": "2026-12-21T20:40:41.637547"
+      "last_seen_at": "2026-12-22T20:44:22.476238"
     },
     {
       "id": 1170287,
       "title": "FY27-人力实习生（培训/活动策划方向）(J61367)",
       "company": "新东方",
       "brand": "新东方",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/12aOXN1yoZWb4jYffz1rReDk.png",
       "company_tags": [
         "listed"
       ],
@@ -7942,7 +8511,7 @@
       ],
       "posted_at": "2026-11-25T17:42:12",
       "first_seen_at": "2026-11-25T19:02:25.749516",
-      "last_seen_at": "2026-12-21T19:07:32.339342"
+      "last_seen_at": "2026-12-22T19:33:51.354115"
     },
     {
       "id": 1172921,
@@ -7999,7 +8568,7 @@
       ],
       "posted_at": "2026-11-25T13:44:02",
       "first_seen_at": "2026-11-25T21:32:58.806553",
-      "last_seen_at": "2026-12-21T19:53:17.347897"
+      "last_seen_at": "2026-12-22T19:51:19.928611"
     },
     {
       "id": 1172922,
@@ -8048,14 +8617,14 @@
       ],
       "posted_at": "2026-11-25T13:42:58",
       "first_seen_at": "2026-11-25T21:32:58.806553",
-      "last_seen_at": "2026-12-21T19:53:17.347897"
+      "last_seen_at": "2026-12-22T19:51:19.928611"
     },
     {
       "id": 1171400,
       "title": "实习生（职能-人资方向）",
       "company": "顺丰",
       "brand": "顺丰",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2sGRLy2BJ7hf1xKdLW4byA9u.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/TzfG745CcmL2zwSEZ2caJZb.png",
       "company_tags": [
         "listed"
       ],
@@ -8112,14 +8681,14 @@
       ],
       "posted_at": "2026-11-25T11:03:01",
       "first_seen_at": "2026-11-25T19:41:07.300298",
-      "last_seen_at": "2026-12-21T20:35:13.803792"
+      "last_seen_at": "2026-12-22T20:41:07.966387"
     },
     {
       "id": 1173015,
       "title": "HR实习生（招聘）",
       "company": "富途控股",
       "brand": "富途控股",
-      "company_logo_url": "https://apply-bucket-prod.jinliqiuzhi.com/company-logos/79d3bdcc97481f1ce7c3ea978cdd56ee52bab2e91e421f0ac9d19cb338788025.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2tuusy3AJzA82zH1GZ3qso3D.png",
       "company_tags": [
         "unicorn",
         "listed"
@@ -8168,14 +8737,14 @@
       ],
       "posted_at": "2026-11-25T10:11:16",
       "first_seen_at": "2026-11-25T21:37:42.801117",
-      "last_seen_at": "2026-12-21T19:25:07.886602"
+      "last_seen_at": "2026-12-22T19:22:56.294397"
     },
     {
       "id": 1172938,
       "title": "国际HRBP实习生-留学生专项",
       "company": "元气森林",
       "brand": "元气森林",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1VcGNl1mKPda1iNLJM3Rdq93.png",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/R5KDG2ayezo21L6EVNVnTo.png",
       "company_tags": [
         "unicorn"
       ],
@@ -8225,7 +8794,7 @@
       ],
       "posted_at": "2026-11-25T02:22:40.664000",
       "first_seen_at": "2026-11-25T21:33:40.957510",
-      "last_seen_at": "2026-12-21T19:15:35.609312"
+      "last_seen_at": "2026-12-22T19:13:39.213309"
     },
     {
       "id": 1169610,
@@ -8282,14 +8851,14 @@
       ],
       "posted_at": "2026-11-24T15:54:43",
       "first_seen_at": "2026-11-24T22:42:58.972362",
-      "last_seen_at": "2026-12-21T19:43:03.993066"
+      "last_seen_at": "2026-12-22T20:01:02.415710"
     },
     {
       "id": 1167261,
       "title": "人力实习生",
       "company": "好未来集团",
       "brand": "好未来集团",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1MEWRw1Uf2rC2GYask4bMvHz.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1sk84y4yJefN3fDgRMixyB3.png",
       "company_tags": [
         "listed"
       ],
@@ -8340,7 +8909,7 @@
       "title": "实习生-青岛",
       "company": "恒瑞医药",
       "brand": "恒瑞医药",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2VAR0j1DSQJa4jLRmC1cuPl.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3aFZyj3wuHLD2Iz7el16BuVp.png",
       "company_tags": [
         "listed"
       ],
@@ -8394,75 +8963,14 @@
       ],
       "posted_at": "2026-11-24T14:15:11",
       "first_seen_at": "2026-11-24T21:08:59.916987",
-      "last_seen_at": "2026-12-21T19:44:30.890476"
-    },
-    {
-      "id": 1168866,
-      "title": "实习生-青岛",
-      "company": "恒瑞医药",
-      "brand": "恒瑞医药",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2VAR0j1DSQJa4jLRmC1cuPl.ico",
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://app.mokahr.com/campus-recruitment/hengrui/145997#/job/795c4939-b912-49fa-a674-b32acbfe9868",
-      "status": "open",
-      "cities": [
-        "青岛"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "山东",
-          "city": "青岛"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "人力/财务/行政",
-      "subcategory": "人力资源",
-      "category_l3": "人力资源专员/助理",
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "医药/医疗"
-      ],
-      "majors": [
-        "心理学",
-        "工商管理",
-        "人力资源管理",
-        "行政管理"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "本科及以上学历，人力资源管理、行政管理、心理学、工商管理等相关专业优先考虑；",
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "Office办公软件",
-        "数据整理",
-        "文档编辑",
-        "信息录入",
-        "表格处理",
-        "沟通协调能力"
-      ],
-      "posted_at": "2026-11-24T14:15:11",
-      "first_seen_at": "2026-11-24T21:00:40.395965",
-      "last_seen_at": "2026-12-21T19:38:45.497856"
+      "last_seen_at": "2026-12-22T19:42:23.051769"
     },
     {
       "id": 1169223,
       "title": "国际化HRBP实习生（可转正）",
       "company": "元气森林",
       "brand": "元气森林",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1VcGNl1mKPda1iNLJM3Rdq93.png",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/R5KDG2ayezo21L6EVNVnTo.png",
       "company_tags": [
         "unicorn"
       ],
@@ -8512,7 +9020,7 @@
       ],
       "posted_at": "2026-11-24T10:01:03.329000",
       "first_seen_at": "2026-11-24T21:36:50.438855",
-      "last_seen_at": "2026-12-21T19:15:35.609312"
+      "last_seen_at": "2026-12-22T19:13:39.213309"
     },
     {
       "id": 1169198,
@@ -8569,351 +9077,7 @@
       ],
       "posted_at": "2026-11-24T00:00:00",
       "first_seen_at": "2026-11-24T21:35:40.728366",
-      "last_seen_at": "2026-12-21T19:23:10.844794"
-    },
-    {
-      "id": 1185689,
-      "title": "人力资源实习生-国际招聘-2027届",
-      "company": "小米集团",
-      "brand": "小米",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4nCdZL3mLaXx3Q6GZX2cQiEL.ico",
-      "company_tags": [
-        "internet",
-        "listed"
-      ],
-      "url": "https://mi.jobs.feishu.cn/internship/position/7711643330287012123/detail",
-      "status": "open",
-      "cities": [
-        "北京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "人力/财务/行政",
-      "subcategory": "人力资源",
-      "category_l3": "招聘",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "互联网/软件"
-      ],
-      "majors": [],
-      "graduation_requirement": "人力资源实习生-国际招聘-2027届",
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "英文听说读写能力",
-        "办公软件"
-      ],
-      "posted_at": "2026-11-23T23:56:22.241000",
-      "first_seen_at": "2026-12-03T16:29:29.959309",
-      "last_seen_at": "2026-12-21T19:21:31.653742"
-    },
-    {
-      "id": 1163692,
-      "title": "人力实习生",
-      "company": "重庆希尔安药业有限公司",
-      "brand": "重庆希尔安药业",
-      "company_logo_url": null,
-      "company_tags": [
-        "unicorn"
-      ],
-      "url": "https://www.iguopin.com/job/detail?id=228360355275869338",
-      "status": "open",
-      "cities": [
-        "重庆"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "重庆",
-          "city": "重庆"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "人力/财务/行政",
-      "subcategory": "人力资源",
-      "category_l3": "人力资源专员/助理",
-      "education_min": "college",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "医药/医疗"
-      ],
-      "majors": [
-        "信息管理与信息系统",
-        "人力资源管理",
-        "行政管理"
-      ],
-      "graduation_requirement": "大专及以上在校生",
-      "major_requirement": "大专及以上在校生，人力资源、档案管理、信息管理、行政管理等相关专业优先；",
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "在校生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": 120,
-      "salary_max": 150,
-      "skills": [
-        "Excel、Word等办公软件",
-        "核对能力"
-      ],
-      "posted_at": "2026-11-23T17:16:09",
-      "first_seen_at": "2026-11-23T19:00:18.922099",
-      "last_seen_at": "2026-12-21T20:56:22.838487"
-    },
-    {
-      "id": 1165818,
-      "title": "人力实习生（BGI-Nutri）(J29006)",
-      "company": "华大基因",
-      "brand": "华大基因",
-      "company_logo_url": null,
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://genomics.zhiye.com/intern/detail?jobAdId=fd6f2b94-2e08-4e07-9bac-d99c65747636",
-      "status": "open",
-      "cities": [
-        "深圳"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "广东",
-          "city": "深圳"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "人力/财务/行政",
-      "subcategory": "人力资源",
-      "category_l3": "人力资源专员/助理",
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "医药/医疗"
-      ],
-      "majors": [
-        "社会学",
-        "心理学",
-        "管理学",
-        "人力资源管理"
-      ],
-      "graduation_requirement": "本科及以上学历在读",
-      "major_requirement": "人力资源管理、心理学、管理学、社会学等相关专业优先",
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "office办公软件（Word、Excel、PPT）",
-        "基础数据处理能力"
-      ],
-      "posted_at": "2026-11-23T14:25:01",
-      "first_seen_at": "2026-11-23T21:49:24.955555",
-      "last_seen_at": "2026-12-21T21:12:29.604601"
-    },
-    {
-      "id": 1166115,
-      "title": "HR实习生（AI方向）",
-      "company": "复星财富",
-      "brand": "复星财富",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/44pI4Y2LGX0w4uUdnowk2YB.png",
-      "company_tags": [],
-      "url": "https://app.mokahr.com/campus-recruitment/fosunwealth/146703#/job/4b54f66d-8fb7-411c-b1f6-ef0a8708e3ee",
-      "status": "open",
-      "cities": [
-        "深圳"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "广东",
-          "city": "深圳"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "人力/财务/行政",
-      "subcategory": "人力资源",
-      "category_l3": "人力资源专员/助理",
-      "education_min": null,
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "金融"
-      ],
-      "majors": [],
-      "graduation_requirement": null,
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "AI Agent 工作流",
-        "AI 招聘、AI 培训等自动化工具",
-        "AI 数字员工、智能问答相关基础认知",
-        "话术配置",
-        "流程调试",
-        "知识库搭建",
-        "FAQ 整理",
-        "语料标注",
-        "AI 平台操作",
-        "需求理解",
-        "文档整理能力"
-      ],
-      "posted_at": "2026-11-23T09:33:35",
-      "first_seen_at": "2026-11-23T22:06:58.234826",
-      "last_seen_at": "2026-12-21T19:33:55.552886"
-    },
-    {
-      "id": 1166066,
-      "title": "HR实习生（AI方向）",
-      "company": "复星财富",
-      "brand": "复星财富",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/44pI4Y2LGX0w4uUdnowk2YB.png",
-      "company_tags": [],
-      "url": "https://app.mokahr.com/campus-recruitment/fosunwealth/170612#/job/4b54f66d-8fb7-411c-b1f6-ef0a8708e3ee",
-      "status": "open",
-      "cities": [
-        "深圳"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "广东",
-          "city": "深圳"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "人力/财务/行政",
-      "subcategory": "人力资源",
-      "category_l3": "人力资源专员/助理",
-      "education_min": null,
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "金融"
-      ],
-      "majors": [],
-      "graduation_requirement": null,
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "AI Agent 工作流",
-        "AI 招聘、AI 培训等自动化工具",
-        "AI 数字员工、智能问答相关基础认知",
-        "话术配置",
-        "流程调试",
-        "知识库搭建",
-        "FAQ 整理",
-        "语料标注",
-        "AI 平台操作",
-        "需求理解",
-        "文档整理"
-      ],
-      "posted_at": "2026-11-23T09:33:35",
-      "first_seen_at": "2026-11-23T22:02:22.574195",
-      "last_seen_at": "2026-12-21T19:33:59.333887"
-    },
-    {
-      "id": 1163621,
-      "title": "招聘实习生-【电商HR】",
-      "company": "快手",
-      "brand": "快手",
-      "company_logo_url": null,
-      "company_tags": [
-        "internet",
-        "unicorn",
-        "listed"
-      ],
-      "url": "https://zhaopin.kuaishou.cn#/official/trainee/job-info/29555",
-      "status": "open",
-      "cities": [
-        "北京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "人力/财务/行政",
-      "subcategory": "人力资源",
-      "category_l3": "招聘",
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "互联网/软件"
-      ],
-      "majors": [
-        "心理学",
-        "人力资源管理"
-      ],
-      "graduation_requirement": "27届及以后毕业的本科或研究生，人力资源管理或心理学专业优先",
-      "major_requirement": "人力资源管理或心理学专业优先",
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "Excel、Word、PPT等办公软件"
-      ],
-      "posted_at": "2026-11-23T06:58:39",
-      "first_seen_at": "2026-11-23T19:03:29.883654",
-      "last_seen_at": "2026-12-21T20:35:14.272639"
+      "last_seen_at": "2026-12-22T19:23:12.816230"
     }
   ]
 }

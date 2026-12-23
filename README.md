@@ -1,8 +1,8 @@
 # 2027 人力资源实习岗位清单（每日更新）· 锦鲤求职
 
-最近 30 天企业官网新发布的人力资源方向的实习岗位，兼顾 2026 届春招补录与 2027 届实习，共 **162** 个，每天自动更新。
+最近 30 天企业官网新发布的人力资源方向的实习岗位，兼顾 2026 届春招补录与 2027 届实习，共 **165** 个，每天自动更新。
 
-最近更新：**2026-12-22**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
+最近更新：**2026-12-23**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
 
 ---
 
@@ -16,7 +16,7 @@
   </a>
 </p>
 
-<p>本页仅展示最新 <b>162</b> 条。前往 <b><a href="https://jinliqiuzhi.com/dashboard/jobs?tab=all&type=intern&subcategory=%E4%BA%BA%E5%8A%9B%E8%B5%84%E6%BA%90&from=github&intent=%E4%BA%BA%E5%8A%9B%E8%B5%84%E6%BA%90%E5%AE%9E%E4%B9%A0&utm_source=github&utm_medium=readme_site&utm_campaign=2027_hr_internship">锦鲤求职 · 人力资源实习全量岗位</a></b> 按城市、学历、薪资筛选全量在招岗位：</p>
+<p>本页仅展示最新 <b>165</b> 条。前往 <b><a href="https://jinliqiuzhi.com/dashboard/jobs?tab=all&type=intern&subcategory=%E4%BA%BA%E5%8A%9B%E8%B5%84%E6%BA%90&from=github&intent=%E4%BA%BA%E5%8A%9B%E8%B5%84%E6%BA%90%E5%AE%9E%E4%B9%A0&utm_source=github&utm_medium=readme_site&utm_campaign=2027_hr_internship">锦鲤求职 · 人力资源实习全量岗位</a></b> 按城市、学历、薪资筛选全量在招岗位：</p>
 
 <p>
   <a href="https://jinliqiuzhi.com/dashboard/jobs?tab=all&type=intern&subcategory=%E4%BA%BA%E5%8A%9B%E8%B5%84%E6%BA%90&from=github&intent=%E4%BA%BA%E5%8A%9B%E8%B5%84%E6%BA%90%E5%AE%9E%E4%B9%A0&utm_source=github&utm_medium=readme_site&utm_campaign=2027_hr_internship">
@@ -30,12 +30,12 @@
 
 ## 目录
 
-- [招聘](#招聘)（67）
-- [人力资源专员/助理](#人力资源专员助理)（64）
+- [招聘](#招聘)（71）
+- [人力资源专员/助理](#人力资源专员助理)（63）
 - [培训](#培训)（11）
-- [HRBP](#hrbp)（6）
+- [HRBP](#hrbp)（7）
 - [组织发展](#组织发展)（3）
-- [企业文化](#企业文化)（3）
+- [企业文化](#企业文化)（2）
 - [员工关系](#员工关系)（2）
 - [薪酬绩效](#薪酬绩效)（2）
 - [其他](#其他)（4）
@@ -44,6 +44,12 @@
 
 | 公司 | 岗位（点击投递） | 城市 | 发布日 | 截止 |
 |---|---|---|---|---|
+| **携程** | **[人力资源实习生（招聘方向）](https://jinliqiuzhi.com/jobs/1220778.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hr_internship&utm_content=%E6%8B%9B%E8%81%98)** | 北京 | 2026-12-22 | — |
+| **恒瑞医药** | **[HRBP/人力资源实习生（招聘支持方向）](https://jinliqiuzhi.com/jobs/1220256.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hr_internship&utm_content=%E6%8B%9B%E8%81%98)** | 南京、连云港 | 2026-12-22 | — |
+| ↳ | **[HRBP/人力资源实习生（招聘支持方向）](https://jinliqiuzhi.com/jobs/1220225.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hr_internship&utm_content=%E6%8B%9B%E8%81%98)** | 南京、连云港 | 2026-12-22 | — |
+| **特斯拉** | **[2027届/2028届-研发招聘实习生，车辆软件](https://jinliqiuzhi.com/jobs/1220885.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hr_internship&utm_content=%E6%8B%9B%E8%81%98)** | 上海 | 2026-12-22 | — |
+| **卡奥斯** | **[实习生（人力资源）](https://jinliqiuzhi.com/jobs/1219638.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hr_internship&utm_content=%E6%8B%9B%E8%81%98)** | 青岛 | 2026-12-22 | — |
+| **携程集团** | **[人力资源实习生（招聘方向）(MJ038261)](https://jinliqiuzhi.com/jobs/1220081.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hr_internship&utm_content=%E6%8B%9B%E8%81%98)** | 北京 | 2026-12-22 | — |
 | **武汉安桢瑞网络科技** | **[猎头助理实习生（自招）](https://jinliqiuzhi.com/jobs/1218958.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hr_internship&utm_content=%E6%8B%9B%E8%81%98)** | 武汉 | 2026-12-21 | — |
 | **携程** | **[人力资源实习生（招聘方向）](https://jinliqiuzhi.com/jobs/1216046.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hr_internship&utm_content=%E6%8B%9B%E8%81%98)** | 青岛 | 2026-12-18 | — |
 | **阶跃星辰** | **[招聘实习生](https://jinliqiuzhi.com/jobs/1215912.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hr_internship&utm_content=%E6%8B%9B%E8%81%98)** | 北京 | 2026-12-18 | — |
@@ -109,13 +115,15 @@
 | **北森** | **[HRBP实习生（招聘方向）(J14948)](https://jinliqiuzhi.com/jobs/1169610.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hr_internship&utm_content=%E6%8B%9B%E8%81%98)** | 成都 | 2026-11-24 | — |
 | **好未来集团** | **[人力实习生](https://jinliqiuzhi.com/jobs/1167261.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hr_internship&utm_content=%E6%8B%9B%E8%81%98)** | 沈阳 | 2026-11-24 | — |
 | **元气森林** | **[国际化HRBP实习生（可转正）](https://jinliqiuzhi.com/jobs/1169223.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hr_internship&utm_content=%E6%8B%9B%E8%81%98)** | 北京 | 2026-11-24 | — |
-| **小米** | **[人力资源实习生-国际招聘-2027届](https://jinliqiuzhi.com/jobs/1185689.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hr_internship&utm_content=%E6%8B%9B%E8%81%98)** | 北京 | 2026-11-24 | — |
-| **快手** | **[招聘实习生-【电商HR】](https://jinliqiuzhi.com/jobs/1163621.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hr_internship&utm_content=%E6%8B%9B%E8%81%98)** | 北京 | 2026-11-23 | — |
 
 ## 人力资源专员/助理
 
 | 公司 | 岗位（点击投递） | 城市 | 发布日 | 截止 |
 |---|---|---|---|---|
+| **吉利科技集团** | **[人力实习生](https://jinliqiuzhi.com/jobs/1220971.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hr_internship&utm_content=%E4%BA%BA%E5%8A%9B%E8%B5%84%E6%BA%90%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86)** | 台州 | 2026-12-22 | — |
+| **吉利汽车** | **[人力实习生](https://jinliqiuzhi.com/jobs/1219901.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hr_internship&utm_content=%E4%BA%BA%E5%8A%9B%E8%B5%84%E6%BA%90%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86)** | 台州 | 2026-12-22 | — |
+| **特斯拉** | **[人力资源实习生-北京](https://jinliqiuzhi.com/jobs/1220884.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hr_internship&utm_content=%E4%BA%BA%E5%8A%9B%E8%B5%84%E6%BA%90%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86)** | 北京 | 2026-12-22 | — |
+| **沐瞳科技** | **[HR实习生](https://jinliqiuzhi.com/jobs/1219961.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hr_internship&utm_content=%E4%BA%BA%E5%8A%9B%E8%B5%84%E6%BA%90%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86)** | 上海 | 2026-12-22 | — |
 | **纵腾** | **[实习生](https://jinliqiuzhi.com/jobs/1219424.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hr_internship&utm_content=%E4%BA%BA%E5%8A%9B%E8%B5%84%E6%BA%90%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86)** | 深圳 | 2026-12-21 | — |
 | **北京航天世景信息技术** | **[实习生（人力）](https://jinliqiuzhi.com/jobs/1217721.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hr_internship&utm_content=%E4%BA%BA%E5%8A%9B%E8%B5%84%E6%BA%90%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86)** | 北京 | 2026-12-21 | — |
 | **成都东安湖馨乐庭公寓酒店** | **[人力资源部实习生(J17774)](https://jinliqiuzhi.com/jobs/1217132.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hr_internship&utm_content=%E4%BA%BA%E5%8A%9B%E8%B5%84%E6%BA%90%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86)** | 成都 | 2026-12-20 | — |
@@ -174,12 +182,7 @@
 | **沪东重机** | **[人力资源助理【实习生】](https://jinliqiuzhi.com/jobs/1175665.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hr_internship&utm_content=%E4%BA%BA%E5%8A%9B%E8%B5%84%E6%BA%90%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86)** | 上海 | 2026-11-26 | — |
 | **顺丰** | **[实习生（职能-人资方向）](https://jinliqiuzhi.com/jobs/1171400.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hr_internship&utm_content=%E4%BA%BA%E5%8A%9B%E8%B5%84%E6%BA%90%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86)** | 天津、太原、深圳 | 2026-11-25 | — |
 | **恒瑞医药** | **[实习生-青岛](https://jinliqiuzhi.com/jobs/1168939.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hr_internship&utm_content=%E4%BA%BA%E5%8A%9B%E8%B5%84%E6%BA%90%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86)** | 青岛 | 2026-11-24 | — |
-| ↳ | **[实习生-青岛](https://jinliqiuzhi.com/jobs/1168866.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hr_internship&utm_content=%E4%BA%BA%E5%8A%9B%E8%B5%84%E6%BA%90%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86)** | 青岛 | 2026-11-24 | — |
 | **银联国际** | **[招聘培训岗实习生](https://jinliqiuzhi.com/jobs/1169198.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hr_internship&utm_content=%E4%BA%BA%E5%8A%9B%E8%B5%84%E6%BA%90%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86)** | 上海 | 2026-11-24 | — |
-| **重庆希尔安药业** | **[人力实习生](https://jinliqiuzhi.com/jobs/1163692.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hr_internship&utm_content=%E4%BA%BA%E5%8A%9B%E8%B5%84%E6%BA%90%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86)** | 重庆 | 2026-11-24 | — |
-| **华大基因** | **[人力实习生（BGI-Nutri）(J29006)](https://jinliqiuzhi.com/jobs/1165818.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hr_internship&utm_content=%E4%BA%BA%E5%8A%9B%E8%B5%84%E6%BA%90%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86)** | 深圳 | 2026-11-23 | — |
-| **复星财富** | **[HR实习生（AI方向）](https://jinliqiuzhi.com/jobs/1166115.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hr_internship&utm_content=%E4%BA%BA%E5%8A%9B%E8%B5%84%E6%BA%90%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86)** | 深圳 | 2026-11-23 | — |
-| ↳ | **[HR实习生（AI方向）](https://jinliqiuzhi.com/jobs/1166066.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hr_internship&utm_content=%E4%BA%BA%E5%8A%9B%E8%B5%84%E6%BA%90%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86)** | 深圳 | 2026-11-23 | — |
 
 ## 培训
 
@@ -201,6 +204,7 @@
 
 | 公司 | 岗位（点击投递） | 城市 | 发布日 | 截止 |
 |---|---|---|---|---|
+| **深圳麦格米特电气** | **[HRBP实习生](https://jinliqiuzhi.com/jobs/1219781.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hr_internship&utm_content=HRBP)** | 深圳 | 2026-12-22 | — |
 | **众安集团** | **[HRBP实习生-二部](https://jinliqiuzhi.com/jobs/1212782.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hr_internship&utm_content=HRBP)** | 上海 | 2026-12-16 | — |
 | **Amer Sports** | **[ARC'TERYX HRBP Intern](https://jinliqiuzhi.com/jobs/1203285.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hr_internship&utm_content=HRBP)** | 上海 | 2026-12-10 | — |
 | **长川科技** | **[【2026实习】HRBP助理（成都南）](https://jinliqiuzhi.com/jobs/1200765.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hr_internship&utm_content=HRBP)** | 成都 | 2026-12-09 | — |
@@ -222,7 +226,6 @@
 |---|---|---|---|---|
 | **顺丰科技** | **[KJB-人力资源实习生（企业文化方向）](https://jinliqiuzhi.com/jobs/1212577.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hr_internship&utm_content=%E4%BC%81%E4%B8%9A%E6%96%87%E5%8C%96)** | — | 2026-12-16 | — |
 | **中微半导体设备** | **[企业文化实习生](https://jinliqiuzhi.com/jobs/1195383.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hr_internship&utm_content=%E4%BC%81%E4%B8%9A%E6%96%87%E5%8C%96)** | 上海 | 2026-12-07 | — |
-| **滴滴** | **[日常实习-文化实习生-人力资源部【MJ020943】](https://jinliqiuzhi.com/jobs/1189567.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hr_internship&utm_content=%E4%BC%81%E4%B8%9A%E6%96%87%E5%8C%96)** | — | 2026-12-01 | — |
 
 ## 员工关系
 
