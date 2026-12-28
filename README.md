@@ -1,8 +1,8 @@
 # 2027 人力资源实习岗位清单（每日更新）· 锦鲤求职
 
-最近 30 天企业官网新发布的人力资源方向的实习岗位，兼顾 2026 届春招补录与 2027 届实习，共 **145** 个，每天自动更新。
+最近 30 天企业官网新发布的人力资源方向的实习岗位，兼顾 2026 届春招补录与 2027 届实习，共 **144** 个，每天自动更新。
 
-最近更新：**2026-12-27**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
+最近更新：**2026-12-28**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
 
 ---
 
@@ -16,7 +16,7 @@
   </a>
 </p>
 
-<p>本页仅展示最新 <b>145</b> 条。前往 <b><a href="https://jinliqiuzhi.com/dashboard/jobs?tab=all&type=intern&subcategory=%E4%BA%BA%E5%8A%9B%E8%B5%84%E6%BA%90&from=github&intent=%E4%BA%BA%E5%8A%9B%E8%B5%84%E6%BA%90%E5%AE%9E%E4%B9%A0&utm_source=github&utm_medium=readme_site&utm_campaign=2027_hr_internship">锦鲤求职 · 人力资源实习全量岗位</a></b> 按城市、学历、薪资筛选全量在招岗位：</p>
+<p>本页仅展示最新 <b>144</b> 条。前往 <b><a href="https://jinliqiuzhi.com/dashboard/jobs?tab=all&type=intern&subcategory=%E4%BA%BA%E5%8A%9B%E8%B5%84%E6%BA%90&from=github&intent=%E4%BA%BA%E5%8A%9B%E8%B5%84%E6%BA%90%E5%AE%9E%E4%B9%A0&utm_source=github&utm_medium=readme_site&utm_campaign=2027_hr_internship">锦鲤求职 · 人力资源实习全量岗位</a></b> 按城市、学历、薪资筛选全量在招岗位：</p>
 
 <p>
   <a href="https://jinliqiuzhi.com/dashboard/jobs?tab=all&type=intern&subcategory=%E4%BA%BA%E5%8A%9B%E8%B5%84%E6%BA%90&from=github&intent=%E4%BA%BA%E5%8A%9B%E8%B5%84%E6%BA%90%E5%AE%9E%E4%B9%A0&utm_source=github&utm_medium=readme_site&utm_campaign=2027_hr_internship">
@@ -38,7 +38,7 @@
 - [薪酬绩效](#薪酬绩效)（4）
 - [企业文化](#企业文化)（3）
 - [员工关系](#员工关系)（1）
-- [其他](#其他)（4）
+- [其他](#其他)（3）
 
 ## 招聘
 
@@ -228,7 +228,6 @@
 | **海康威视** | **[微影传感-人力实习生-杭州桐庐](https://jinliqiuzhi.com/jobs/1215747.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hr_internship&utm_content=other)** | 杭州 | 2026-12-18 | — |
 | **博世** | **[人事数字化实习生-EM](https://jinliqiuzhi.com/jobs/1203103.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hr_internship&utm_content=other)** | 长沙 | 2026-12-10 | — |
 | **北京上为咨询** | **[人才测评实习生自招](https://jinliqiuzhi.com/jobs/1180144.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hr_internship&utm_content=other)** | 北京 | 2026-11-30 | — |
-| **睿创微纳** | **[HR实习生](https://jinliqiuzhi.com/jobs/1179769.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_hr_internship&utm_content=other)** | 苏州 | 2026-11-28 | — |
 
 ## 按方向看（锦鲤求职全职类岗位矩阵）
 
